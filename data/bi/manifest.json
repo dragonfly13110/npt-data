@@ -538,15 +538,15 @@
       "table": "public_agricultural_prices",
       "title": "ราคาพืชเกษตรและไม้ดอกนครปฐม · มาตรฐานรัฐ + เอกชนทางเลือก",
       "status": "ready",
-      "count": 7336,
-      "fetchedAt": "2026-12-08T13:11:57.370Z",
-      "dataAsOf": "2026-12-08",
-      "dataAsOfLabel": "2026-12-08",
+      "count": 7212,
+      "fetchedAt": "2026-12-09T14:50:36.852Z",
+      "dataAsOf": "2026-12-09",
+      "dataAsOfLabel": "2026-12-09",
       "updateFrequency": "ตรวจต้นทางรายวัน",
       "freshnessStatus": "ตรวจวันที่ต้นทาง ไม่ใช่วันดึงสำเนา",
       "scope": "รับซื้อ (สศก.) · ขายส่ง/ปลีก (กรมการค้าภายใน) · เอกชนทางเลือก (สี่มุมเมือง)",
-      "bytes": 9712311,
-      "sha256": "5a982426f7cf1c0962a33b1a1aebba1c59d4ab87ae2a09b99785fda0dadd99e7"
+      "bytes": 9536894,
+      "sha256": "4bcba1333ae1256e09ed29d14a97f1e74b7f085eee728f39f0f779665207e9ae"
     },
     {
       "table": "public_flood_monitor",
