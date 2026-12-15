@@ -1,0 +1,261 @@
+{
+  "source_url": "https://data.go.th/dataset/land-use-plant",
+  "metadata_modified": "2026-08-25T00:15:47.551205",
+  "resource_modified": "2026-08-17T06:55:36.291940",
+  "retrieved_at": "2026-12-15T14:01:38Z",
+  "total": 42,
+  "records": [
+    {
+      "year": 2568,
+      "district": "เมืองนครปฐม",
+      "land_use": "ข้าว",
+      "area_rai": 9058.0
+    },
+    {
+      "year": 2568,
+      "district": "เมืองนครปฐม",
+      "land_use": "พืชไร่",
+      "area_rai": 22959.0
+    },
+    {
+      "year": 2568,
+      "district": "เมืองนครปฐม",
+      "land_use": "ไม้ผลไม้ยืนต้น",
+      "area_rai": 6325.0
+    },
+    {
+      "year": 2568,
+      "district": "เมืองนครปฐม",
+      "land_use": "พืชผัก",
+      "area_rai": 16512.0
+    },
+    {
+      "year": 2568,
+      "district": "เมืองนครปฐม",
+      "land_use": "ไม้ดอกไม้ประดับ",
+      "area_rai": 1553.0
+    },
+    {
+      "year": 2568,
+      "district": "เมืองนครปฐม",
+      "land_use": "สมุนไพร/เครื่องเทศ",
+      "area_rai": 85.0
+    },
+    {
+      "year": 2568,
+      "district": "กำแพงแสน",
+      "land_use": "ข้าว",
+      "area_rai": 22378.0
+    },
+    {
+      "year": 2568,
+      "district": "กำแพงแสน",
+      "land_use": "พืชไร่",
+      "area_rai": 103321.0
+    },
+    {
+      "year": 2568,
+      "district": "กำแพงแสน",
+      "land_use": "ไม้ผลไม้ยืนต้น",
+      "area_rai": 2639.0
+    },
+    {
+      "year": 2568,
+      "district": "กำแพงแสน",
+      "land_use": "พืชผัก",
+      "area_rai": 13344.0
+    },
+    {
+      "year": 2568,
+      "district": "กำแพงแสน",
+      "land_use": "ไม้ดอกไม้ประดับ",
+      "area_rai": 1251.0
+    },
+    {
+      "year": 2568,
+      "district": "กำแพงแสน",
+      "land_use": "สมุนไพร/เครื่องเทศ",
+      "area_rai": 80.0
+    },
+    {
+      "year": 2568,
+      "district": "นครชัยศรี",
+      "land_use": "ข้าว",
+      "area_rai": 26774.0
+    },
+    {
+      "year": 2568,
+      "district": "นครชัยศรี",
+      "land_use": "พืชไร่",
+      "area_rai": 119.0
+    },
+    {
+      "year": 2568,
+      "district": "นครชัยศรี",
+      "land_use": "ไม้ผลไม้ยืนต้น",
+      "area_rai": 10038.0
+    },
+    {
+      "year": 2568,
+      "district": "นครชัยศรี",
+      "land_use": "พืชผัก",
+      "area_rai": 10561.0
+    },
+    {
+      "year": 2568,
+      "district": "นครชัยศรี",
+      "land_use": "ไม้ดอกไม้ประดับ",
+      "area_rai": 4773.0
+    },
+    {
+      "year": 2568,
+      "district": "นครชัยศรี",
+      "land_use": "สมุนไพร/เครื่องเทศ",
+      "area_rai": 219.0
+    },
+    {
+      "year": 2568,
+      "district": "ดอนตูม",
+      "land_use": "ข้าว",
+      "area_rai": 13783.0
+    },
+    {
+      "year": 2568,
+      "district": "ดอนตูม",
+      "land_use": "พืชไร่",
+      "area_rai": 226.0
+    },
+    {
+      "year": 2568,
+      "district": "ดอนตูม",
+      "land_use": "ไม้ผลไม้ยืนต้น",
+      "area_rai": 4795.0
+    },
+    {
+      "year": 2568,
+      "district": "ดอนตูม",
+      "land_use": "พืชผัก",
+      "area_rai": 5217.0
+    },
+    {
+      "year": 2568,
+      "district": "ดอนตูม",
+      "land_use": "ไม้ดอกไม้ประดับ",
+      "area_rai": 1140.0
+    },
+    {
+      "year": 2568,
+      "district": "ดอนตูม",
+      "land_use": "สมุนไพร/เครื่องเทศ",
+      "area_rai": 156.0
+    },
+    {
+      "year": 2568,
+      "district": "บางเลน",
+      "land_use": "ข้าว",
+      "area_rai": 136500.0
+    },
+    {
+      "year": 2568,
+      "district": "บางเลน",
+      "land_use": "พืชไร่",
+      "area_rai": 203.0
+    },
+    {
+      "year": 2568,
+      "district": "บางเลน",
+      "land_use": "ไม้ผลไม้ยืนต้น",
+      "area_rai": 4699.0
+    },
+    {
+      "year": 2568,
+      "district": "บางเลน",
+      "land_use": "พืชผัก",
+      "area_rai": 6587.0
+    },
+    {
+      "year": 2568,
+      "district": "บางเลน",
+      "land_use": "ไม้ดอกไม้ประดับ",
+      "area_rai": 4534.0
+    },
+    {
+      "year": 2568,
+      "district": "บางเลน",
+      "land_use": "สมุนไพร/เครื่องเทศ",
+      "area_rai": 680.0
+    },
+    {
+      "year": 2568,
+      "district": "สามพราน",
+      "land_use": "ข้าว",
+      "area_rai": 5271.0
+    },
+    {
+      "year": 2568,
+      "district": "สามพราน",
+      "land_use": "พืชไร่",
+      "area_rai": 38.0
+    },
+    {
+      "year": 2568,
+      "district": "สามพราน",
+      "land_use": "ไม้ผลไม้ยืนต้น",
+      "area_rai": 27577.0
+    },
+    {
+      "year": 2568,
+      "district": "สามพราน",
+      "land_use": "พืชผัก",
+      "area_rai": 1598.0
+    },
+    {
+      "year": 2568,
+      "district": "สามพราน",
+      "land_use": "ไม้ดอกไม้ประดับ",
+      "area_rai": 4079.0
+    },
+    {
+      "year": 2568,
+      "district": "สามพราน",
+      "land_use": "สมุนไพร/เครื่องเทศ",
+      "area_rai": 398.0
+    },
+    {
+      "year": 2568,
+      "district": "พุทธมณฑล",
+      "land_use": "ข้าว",
+      "area_rai": 11016.0
+    },
+    {
+      "year": 2568,
+      "district": "พุทธมณฑล",
+      "land_use": "พืชไร่",
+      "area_rai": 0.0
+    },
+    {
+      "year": 2568,
+      "district": "พุทธมณฑล",
+      "land_use": "ไม้ผลไม้ยืนต้น",
+      "area_rai": 731.0
+    },
+    {
+      "year": 2568,
+      "district": "พุทธมณฑล",
+      "land_use": "พืชผัก",
+      "area_rai": 182.0
+    },
+    {
+      "year": 2568,
+      "district": "พุทธมณฑล",
+      "land_use": "ไม้ดอกไม้ประดับ",
+      "area_rai": 873.0
+    },
+    {
+      "year": 2568,
+      "district": "พุทธมณฑล",
+      "land_use": "สมุนไพร/เครื่องเทศ",
+      "area_rai": 0.0
+    }
+  ]
+}
