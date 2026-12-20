@@ -75,15 +75,20 @@ jobs:
       - name: Report retained agro-environment source data
         if: github.event_name != 'push' && steps.agro_environment.outcome == 'failure'
         run: echo '::warning::Agro-environment collection failed. Previous files and their source dates are retained; missing data is not replaced with zero.'
-      - name: Read official prices and reported outbreaks
+      - name: Read DOAE outbreak reports
         id: market_outbreaks
         if: github.event_name != 'push'
         continue-on-error: true
         run: node scripts/bi/market-outbreaks.mjs --reports-only --output output/bi-pages
         working-directory: site
-      - name: Report retained prices and outbreak data
+      - name: Report retained outbreak data
         if: github.event_name != 'push' && steps.market_outbreaks.outcome == 'failure'
-        run: echo '::warning::Official price/outbreak batch failed. Previous JSON, source dates and hashes are retained; no empty replacement is published.'
+        run: echo '::warning::DOAE outbreak collection failed. Previous reports retained.'
+      - name: Read DOA warnings and MOAC per-crop totals
+        if: github.event_name != 'push'
+        continue-on-error: true
+        working-directory: site
+        run: node scripts/bi/market-outbreaks.mjs --bulletins-only --output output/bi-pages
       - name: Collect curated NPT agricultural prices and orchids
         id: multi_market
         continue-on-error: true

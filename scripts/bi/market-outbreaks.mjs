@@ -7,6 +7,18 @@ import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 
 export const MARKET_DATASETS = {
+  public_pest_bulletins: {
+    title: 'คำเตือนกรมวิชาการเกษตรและรายงานรายพืชของกระทรวงเกษตรฯ',
+    types: {
+      agency: 'text',
+      report_date: 'text',
+      end_date: 'text',
+      crop: 'text',
+      detail: 'text',
+      area_rai: 'number',
+      source_url: 'text',
+    },
+  },
   public_agricultural_prices: {
     title: 'ราคาสินค้าเกษตร ณ ตลาดสำคัญ สศก.',
     types: {
@@ -229,7 +241,7 @@ export async function collectPrices(now = new Date()) {
   return safeRows('public_agricultural_prices', rows);
 }
 
-export async function collectReports(now = new Date()) {
+export async function collectReports(now = new Date(), previousDir) {
   const reports = [],
     jobs = [];
   const cache = path.join(os.tmpdir(), 'npt-bi-outbreaks');
@@ -290,15 +302,20 @@ export async function collectReports(now = new Date()) {
       reports.push(record);
       count++;
       const file = path.join(cache, String(post.id) + '.pdf');
-      const bytes = Buffer.from(
-        await (await response(record.source_url)).arrayBuffer()
-      );
-      assert(
-        bytes.length < 8 * 1024 * 1024 &&
-          bytes.subarray(0, 5).toString() === '%PDF-',
-        'Invalid DOAE PDF'
-      );
-      fs.writeFileSync(file, bytes);
+      try {
+        const bytes = Buffer.from(
+          await (await response(record.source_url)).arrayBuffer()
+        );
+        assert(
+          bytes.length < 8 * 1024 * 1024 &&
+            bytes.subarray(0, 5).toString() === '%PDF-',
+          'Invalid DOAE PDF'
+        );
+        fs.writeFileSync(file, bytes);
+      } catch (error) {
+        console.warn('::warning::DOAE PDF ' + record.report_id, error.message);
+        continue;
+      }
       jobs.push({
         file,
         report_id: post.id,
@@ -328,9 +345,28 @@ export async function collectReports(now = new Date()) {
       )
     );
   }
+  assert(parsed.length, 'No readable DOAE reports; retain previous snapshot');
+  // Keep a previously verified document and its rows together if a PDF fails.
+  const previous = (name) => {
+    const file = previousDir && path.join(previousDir, name + '.json');
+    return file && fs.existsSync(file) ? read(file).data : [];
+  };
+  const oldReports = previous('public_outbreak_reports');
+  const oldRows = previous('public_reported_outbreaks');
+  const accepted = [];
   const rows = reports.flatMap((report) => {
     const parts = parsed.filter((r) => r.report_id === report.report_id);
-    assert(parts.length > 0, 'Incomplete parsed report');
+    if (!parts.length) {
+      const old = oldReports.find(
+        (r) =>
+          r.report_group === report.report_group &&
+          r.report_date === report.report_date
+      );
+      const saved = old && oldRows.filter((r) => r.report_id === old.report_id);
+      if (saved?.length) accepted.push(old);
+      return saved || [];
+    }
+    accepted.push(report);
     return parts.map((r) => ({
       ...r,
       report_id: report.report_id,
@@ -342,18 +378,55 @@ export async function collectReports(now = new Date()) {
         'รายงานกรมส่งเสริมการเกษตร ตัวเลขรวมตามหัวข้อ ไม่ใช่ผล AI หรือพื้นที่นครปฐม',
     }));
   });
+  for (const group of Object.values(groupNames)) {
+    const latest = (list) =>
+      list
+        .filter((r) => r.report_group === group)
+        .map((r) => r.report_date)
+        .sort()
+        .at(-1);
+    assert(
+      latest(accepted) && latest(accepted) >= (latest(oldReports) || ''),
+      'Missing or regressing report group ' + group
+    );
+  }
+  assert.equal(
+    new Set(accepted.map((r) => r.source_url)).size,
+    accepted.length,
+    'Duplicate DOAE document URL'
+  );
   return {
-    public_outbreak_reports: safeRows('public_outbreak_reports', reports),
+    public_outbreak_reports: safeRows('public_outbreak_reports', accepted),
     public_reported_outbreaks: safeRows('public_reported_outbreaks', rows),
   };
 }
 
 export async function collectMarketOutbreaks(
   now = new Date(),
-  { reportsOnly = false } = {}
+  { reportsOnly = false, bulletinsOnly = false, previousDir } = {}
 ) {
-  const prices = reportsOnly ? null : await collectPrices(now);
-  const reports = await collectReports(now);
+  const prices = reportsOnly || bulletinsOnly ? null : await collectPrices(now);
+  const reports = bulletinsOnly
+    ? {
+        public_pest_bulletins: safeRows(
+          'public_pest_bulletins',
+          JSON.parse(
+            execFileSync(
+              process.env.BI_PYTHON || 'python',
+              [
+                fileURLToPath(new URL('./pest-bulletins.py', import.meta.url)),
+                path.join(previousDir, 'public_pest_bulletins.json'),
+              ],
+              {
+                encoding: 'utf8',
+                timeout: 120000,
+                env: { ...process.env, PYTHONUTF8: '1' },
+              }
+            )
+          )
+        ),
+      }
+    : await collectReports(now, previousDir);
   return Object.fromEntries(
     Object.entries({
       ...(prices ? { public_agricultural_prices: prices } : {}),
@@ -397,6 +470,12 @@ if (
     );
     const tables = await collectMarketOutbreaks(new Date(), {
       reportsOnly: process.argv.includes('--reports-only'),
+      bulletinsOnly: process.argv.includes('--bulletins-only'),
+      previousDir: fs.existsSync(
+        path.join(output, 'public_outbreak_reports.json')
+      )
+        ? output
+        : path.resolve('data/bi'),
     });
     for (const table of Object.values(tables))
       assert(
@@ -435,9 +514,11 @@ if (
               : 'ตรวจเอกสารรายวัน เผยแพร่ตามรอบกรมฯ',
           freshnessStatus: 'ตรวจวันที่ต้นทาง ไม่ใช่วันดึงสำเนา',
           scope:
-            name === 'public_agricultural_prices'
-              ? 'แยกสินค้า ตลาด จังหวัด และหน่วย'
-              : 'รายงานส่วนกลาง รวมจังหวัดที่รายงาน',
+            name === 'public_pest_bulletins'
+              ? 'คำเตือนล่วงหน้าและยอดรายพืชระดับประเทศ แยกจากพื้นที่รายศัตรูพืช'
+              : name === 'public_agricultural_prices'
+                ? 'แยกสินค้า ตลาด จังหวัด และหน่วย'
+                : 'รายงานส่วนกลาง รวมจังหวัดที่รายงาน',
           bytes: content.length,
           sha256: createHash('sha256').update(content).digest('hex'),
         });

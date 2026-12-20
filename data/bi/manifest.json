@@ -577,34 +577,6 @@
       "sha256": "69ad0440caa9b30b92cca5e02a3e8b8f74f3c291097a0469acfd4bb4f2bc43e2"
     },
     {
-      "table": "public_outbreak_reports",
-      "title": "เอกสารรายงานการระบาดศัตรูพืช กรมส่งเสริมการเกษตร",
-      "status": "ready",
-      "count": 20,
-      "fetchedAt": "2026-11-15T17:07:55.549Z",
-      "dataAsOf": "2026-10-28",
-      "dataAsOfLabel": "2026-10-28",
-      "updateFrequency": "ตรวจเอกสารรายวัน เผยแพร่ตามรอบกรมฯ",
-      "freshnessStatus": "ตรวจวันที่ต้นทาง ไม่ใช่วันดึงสำเนา",
-      "scope": "รายงานส่วนกลาง รวมจังหวัดที่รายงาน",
-      "bytes": 17597,
-      "sha256": "e162050d5c46d52359391fcf504d0994706b28649c44499bf51105c62bb93979"
-    },
-    {
-      "table": "public_reported_outbreaks",
-      "title": "พื้นที่ระบาดตามรายงานส่วนกลาง รวมจังหวัดที่รายงาน",
-      "status": "ready",
-      "count": 368,
-      "fetchedAt": "2026-11-15T17:07:55.549Z",
-      "dataAsOf": "2026-10-28",
-      "dataAsOfLabel": "2026-10-28",
-      "updateFrequency": "ตรวจเอกสารรายวัน เผยแพร่ตามรอบกรมฯ",
-      "freshnessStatus": "ตรวจวันที่ต้นทาง ไม่ใช่วันดึงสำเนา",
-      "scope": "รายงานส่วนกลาง รวมจังหวัดที่รายงาน",
-      "bytes": 378151,
-      "sha256": "71ec6baf7e80adf850c988abbe41698a6fa1e808d0f9476b7e88fe8af04fa8c7"
-    },
-    {
       "table": "public_soil_water",
       "title": "ความชื้นดินและ ET₀ จากแบบจำลอง",
       "count": 98,
@@ -617,6 +589,48 @@
       "scope": "ข้อมูลสรุปนครปฐม ไม่มีข้อมูลรายบุคคล",
       "bytes": 42079,
       "sha256": "1300c38578a7010997a482bda14a82f01cc61dbf19ccb595a35b898d92944410"
+    },
+    {
+      "table": "public_pest_bulletins",
+      "title": "คำเตือนกรมวิชาการเกษตรและรายงานรายพืชของกระทรวงเกษตรฯ",
+      "status": "ready",
+      "count": 25,
+      "fetchedAt": "2026-12-20T15:39:58.358Z",
+      "dataAsOf": "2026-12-09",
+      "dataAsOfLabel": "2026-12-09",
+      "updateFrequency": "ตรวจเอกสารรายวัน เผยแพร่ตามรอบกรมฯ",
+      "freshnessStatus": "ตรวจวันที่ต้นทาง ไม่ใช่วันดึงสำเนา",
+      "scope": "คำเตือนล่วงหน้าและยอดรายพืชระดับประเทศ แยกจากพื้นที่รายศัตรูพืช",
+      "bytes": 8670,
+      "sha256": "c766fda3252d273383bc8b2d0a2023e7112320b10f19f7a8d4c45bd4576a6c4e"
+    },
+    {
+      "table": "public_outbreak_reports",
+      "title": "เอกสารรายงานการระบาดศัตรูพืช กรมส่งเสริมการเกษตร",
+      "status": "ready",
+      "count": 24,
+      "fetchedAt": "2026-12-20T15:40:03.440Z",
+      "dataAsOf": "2026-12-09",
+      "dataAsOfLabel": "2026-12-09",
+      "updateFrequency": "ตรวจเอกสารรายวัน เผยแพร่ตามรอบกรมฯ",
+      "freshnessStatus": "ตรวจวันที่ต้นทาง ไม่ใช่วันดึงสำเนา",
+      "scope": "รายงานส่วนกลาง รวมจังหวัดที่รายงาน",
+      "bytes": 21144,
+      "sha256": "e0e05694335918b7b856f300aaa2cd8c5c0a37c752906c131dbf38a50611a02c"
+    },
+    {
+      "table": "public_reported_outbreaks",
+      "title": "พื้นที่ระบาดตามรายงานส่วนกลาง รวมจังหวัดที่รายงาน",
+      "status": "ready",
+      "count": 473,
+      "fetchedAt": "2026-12-20T15:40:03.440Z",
+      "dataAsOf": "2026-12-09",
+      "dataAsOfLabel": "2026-12-09",
+      "updateFrequency": "ตรวจเอกสารรายวัน เผยแพร่ตามรอบกรมฯ",
+      "freshnessStatus": "ตรวจวันที่ต้นทาง ไม่ใช่วันดึงสำเนา",
+      "scope": "รายงานส่วนกลาง รวมจังหวัดที่รายงาน",
+      "bytes": 442154,
+      "sha256": "badde6ef21a3838a63e73d8eeb6fd967c5e099999b405bc713c18f7b2a02a9d1"
     }
   ]
 }
