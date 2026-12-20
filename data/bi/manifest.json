@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-20T15:40:52.699Z",
+  "fetchedAt": "2026-12-20T16:12:33.483Z",
   "tables": [
     {
       "table": "farmer_registry",
@@ -631,6 +631,20 @@
       "scope": "รายงานส่วนกลาง รวมจังหวัดที่รายงาน",
       "bytes": 442154,
       "sha256": "badde6ef21a3838a63e73d8eeb6fd967c5e099999b405bc713c18f7b2a02a9d1"
+    },
+    {
+      "table": "public_risk_7d",
+      "title": "ฝนย้อนหลังและพยากรณ์ 7 วันสำหรับคะแนนอุทกภัยรายอำเภอ",
+      "count": 7,
+      "status": "ready",
+      "fetchedAt": "2026-12-20T16:12:10.620Z",
+      "dataAsOf": "2026-12-20T16:07:39.094Z",
+      "dataAsOfLabel": "2026-12-20T16:07:39.094Z",
+      "updateFrequency": "ตรวจต้นทางตามรอบส่งออก",
+      "freshnessStatus": "ตรวจวันข้อมูลและข้อจำกัดในหน้า BI",
+      "scope": "ข้อมูลสรุปนครปฐม ไม่มีข้อมูลรายบุคคล",
+      "bytes": 2466,
+      "sha256": "8f8da6d99a5d6b018290933fe0d0db07e5093e0fdbcc60a732cdbd07c47df84f"
     }
   ]
 }

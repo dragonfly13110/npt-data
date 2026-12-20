@@ -7,6 +7,20 @@ import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
 export const AGRO_DATASETS = {
+  public_risk_7d: {
+    title: 'ฝนย้อนหลังและพยากรณ์ 7 วันสำหรับคะแนนอุทกภัยรายอำเภอ',
+    types: {
+      DistrictCode: 'text',
+      DistrictName: 'text',
+      HorizonKey: 'text',
+      PastRainMm: 'number',
+      PastRainSource: 'text',
+      ForecastRainMm: 'number',
+      ForecastSource: 'text',
+      ForecastAt: 'text',
+      UpdatedAt: 'text',
+    },
+  },
   public_soil_water: {
     title: 'ความชื้นดินและ ET₀ จากแบบจำลอง',
     types: {
@@ -66,6 +80,83 @@ async function json(url, fetcher) {
   const response = await fetcher(url, { signal: AbortSignal.timeout(45000) });
   if (!response.ok) throw Error('Source HTTP ' + response.status);
   return response.json();
+}
+
+export function riskRain(current, weather, areas, now) {
+  // Use the older source clock. Re-reading cached inputs must not renew the model.
+  const clocks = [current.metadata?.fetchedAt, weather.meta?.updatedAt].map(
+    Date.parse
+  );
+  assert(
+    clocks.every((t) => Math.abs(now - t) < 48 * 3600000 && t <= +now + 60000)
+  );
+  assert(!['stale', 'error'].includes(current.metadata.status));
+  const stamp = new Date(Math.min(...clocks)).toISOString();
+  const day = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Bangkok' });
+  const dates = Array.from({ length: 7 }, (_, i) =>
+    day.format(clocks[0] + i * 86400000)
+  );
+  const rows = areas.map(({ district_code: code, district }) => {
+    const stations = weather.data.filter(
+      (r) =>
+        String(r.amphoeCode) === code &&
+        r.province === 'นครปฐม' &&
+        number(r.rainAccumulation7dMm) !== null &&
+        r.rainAccumulation7dMm >= 0 &&
+        r.rainAccumulationSource
+    );
+    assert.equal(
+      stations.length,
+      1,
+      'Missing or ambiguous district rain ' + code
+    );
+    const station = stations[0];
+    const measured = Date.parse(
+      station.rainObservedAt
+        ?.replace(' ', 'T')
+        .replace(/(Z|[+-]\d\d:\d\d)?$/, (offset) => offset || '+07:00')
+    );
+    assert(
+      Math.abs(clocks[1] - measured) < 48 * 3600000,
+      'Outdated rain observation ' + code
+    );
+    const rain = current.forecast
+      .filter(
+        (r) =>
+          String(r.amphoeCode) === code &&
+          r.variable === 'ForecastRain' &&
+          r.unit === 'mm' &&
+          r.interval === 'P-Daily'
+      )
+      .sort((a, b) => a.observedAt.localeCompare(b.observedAt));
+    assert.deepEqual(
+      rain.map((r) => day.format(new Date(r.observedAt))),
+      dates,
+      'Incomplete seven-day forecast ' + code
+    );
+    assert(rain.every((r) => number(r.value) !== null && r.value >= 0));
+    return {
+      DistrictCode: code,
+      DistrictName: district,
+      HorizonKey: '7d',
+      PastRainMm: station.rainAccumulation7dMm,
+      PastRainSource: station.rainAccumulationSource,
+      ForecastRainMm: rain.reduce((sum, r) => sum + r.value, 0),
+      ForecastSource: rain[0].forecastSource || rain[0].source,
+      ForecastAt: rain[0].observedAt,
+      UpdatedAt: stamp,
+    };
+  });
+  assert.deepEqual(rows.map((r) => r.DistrictCode).sort(), [
+    '7301',
+    '7302',
+    '7303',
+    '7304',
+    '7305',
+    '7306',
+    '7307',
+  ]);
+  return rows;
 }
 
 export function flattenSoilWater(payload, districts, today) {
@@ -161,6 +252,7 @@ export async function collectAgroEnvironment({
   districtsGeo,
   fetcher = fetch,
   now = new Date(),
+  riskOnly = false,
 }) {
   const districts = districtsGeo.features.map((f) => {
     const coords = f.geometry.coordinates.flat(Infinity);
@@ -192,13 +284,31 @@ export async function collectAgroEnvironment({
     forecast_days: '7',
     timezone: 'Asia/Bangkok',
   });
-  const data = {
-    public_soil_water: flattenSoilWater(
+  const data = {};
+  try {
+    const [current, stations] = await Promise.all(
+      ['public-risk-map-current', 'public-national-weather'].map((name) =>
+        json(base + '/api/' + name, fetcher)
+      )
+    );
+    data.public_risk_7d = riskRain(current, stations, areas, now);
+  } catch (error) {
+    if (riskOnly) throw error;
+    console.warn(
+      '::warning::Retain previous 7-day risk inputs:',
+      error.message
+    );
+  }
+  if (riskOnly) return snapshots(data, fetchedAt);
+  try {
+    data.public_soil_water = flattenSoilWater(
       await json(weather, fetcher),
       areas,
       today
-    ),
-  };
+    );
+  } catch (error) {
+    console.warn('::warning::Retain previous soil water:', error.message);
+  }
   const scratch = fs.mkdtempSync(path.join(os.tmpdir(), 'npt-ndvi-'));
   try {
     const history = await json(
@@ -299,6 +409,10 @@ export async function collectAgroEnvironment({
       `Flood collection failed; retain previous snapshot: ${error.message}`
     );
   }
+  return snapshots(data, fetchedAt);
+}
+
+function snapshots(data, fetchedAt) {
   return Object.fromEntries(
     Object.entries(data).map(([name, rows]) => {
       const types = AGRO_DATASETS[name].types;
@@ -344,7 +458,10 @@ if (
   const geoPath = process.argv.includes('--districts')
     ? process.argv[process.argv.indexOf('--districts') + 1]
     : 'src/data/nakhon_pathom_districts.json';
-  const tables = await collectAgroEnvironment({ districtsGeo: read(geoPath) });
+  const tables = await collectAgroEnvironment({
+    districtsGeo: read(geoPath),
+    riskOnly: process.argv.includes('--risk-only'),
+  });
   fs.mkdirSync(output, { recursive: true });
   const manifestFile = path.join(output, 'manifest.json');
   const manifest = fs.existsSync(manifestFile)
@@ -355,7 +472,7 @@ if (
     assert(Buffer.byteLength(text) < 10 * 1024 * 1024);
     fs.writeFileSync(path.join(output, name + '.json'), text);
     const dates = table.data
-      .map((r) => r.observed_at || r.date || r.source_date)
+      .map((r) => r.UpdatedAt || r.observed_at || r.date || r.source_date)
       .filter(Boolean)
       .sort();
     manifest.tables = manifest.tables.filter((t) => t.table !== name);

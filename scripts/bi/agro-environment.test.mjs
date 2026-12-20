@@ -4,6 +4,7 @@ import { fileURLToPath } from 'node:url';
 import {
   flattenSoilWater,
   flattenFlood,
+  riskRain,
   sameSceneTime,
   collectAgroEnvironment,
 } from './agro-environment.mjs';
@@ -101,6 +102,44 @@ const partial = await collectAgroEnvironment({
       ? { ok: true, json: async () => Array(7).fill(weather[0]) }
       : { ok: false, status: 503 },
 });
+const areas = districtsGeo.features.map(({ properties: p }) => ({
+  district_code: p.amp_code,
+  district: p.amp_th,
+}));
+const stamp = '2026-12-20T08:00:00Z';
+const stations = {
+  meta: { updatedAt: stamp },
+  data: areas.map(({ district_code }) => ({
+    province: 'นครปฐม',
+    amphoeCode: district_code,
+    rainAccumulation7dMm: 0,
+    rainAccumulationSource: 'model',
+    rainObservedAt: '2026-12-20T15:00',
+  })),
+};
+const live = {
+  metadata: { fetchedAt: stamp, status: 'partial' },
+  forecast: areas.flatMap(({ district_code }) =>
+    Array.from({ length: 7 }, (_, i) => ({
+      amphoeCode: district_code,
+      variable: 'ForecastRain',
+      interval: 'P-Daily',
+      unit: 'mm',
+      value: i,
+      source: 'test',
+      observedAt: `2026-12-${20 + i}T07:00:00+07:00`,
+    }))
+  ),
+};
+const risk = () => riskRain(live, stations, areas, new Date(stamp));
+assert.equal(risk()[0].PastRainMm, 0);
+assert.equal(risk()[6].ForecastRainMm, 21);
+assert.throws(() => riskRain(live, stations, areas, new Date('2026-12-23')));
+live.forecast[0].value = null;
+assert.throws(risk);
+live.forecast[0].value = 0;
+live.forecast[1].observedAt = live.forecast[0].observedAt;
+assert.throws(risk);
 assert.equal(partial.public_soil_water.count, 7);
 assert.equal(partial.public_ndvi_classes, undefined);
 assert.equal(partial.public_flood_monitor, undefined);
