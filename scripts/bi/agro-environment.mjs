@@ -87,9 +87,8 @@ export function riskRain(current, weather, areas, now) {
   const clocks = [current.metadata?.fetchedAt, weather.meta?.updatedAt].map(
     Date.parse
   );
-  assert(
-    clocks.every((t) => Math.abs(now - t) < 48 * 3600000 && t <= +now + 60000)
-  );
+  const isRecent = (t) => now - t < 48 * 3600000 && t <= +now + 60000;
+  assert(clocks.every(isRecent));
   assert(!['stale', 'error'].includes(current.metadata.status));
   const stamp = new Date(Math.min(...clocks)).toISOString();
   const day = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Bangkok' });
@@ -117,8 +116,8 @@ export function riskRain(current, weather, areas, now) {
         .replace(/(Z|[+-]\d\d:\d\d)?$/, (offset) => offset || '+07:00')
     );
     assert(
-      Math.abs(clocks[1] - measured) < 48 * 3600000,
-      'Outdated rain observation ' + code
+      isRecent(measured) && Math.abs(clocks[1] - measured) < 48 * 3600000,
+      'Invalid or outdated rain observation ' + code
     );
     const rain = current.forecast
       .filter(

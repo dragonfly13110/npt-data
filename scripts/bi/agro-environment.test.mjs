@@ -135,6 +135,21 @@ const risk = () => riskRain(live, stations, areas, new Date(stamp));
 assert.equal(risk()[0].PastRainMm, 0);
 assert.equal(risk()[6].ForecastRainMm, 21);
 assert.throws(() => riskRain(live, stations, areas, new Date('2026-12-23')));
+const shift = (ms) => new Date(Date.parse(stamp) + ms).toISOString();
+const hour = 3600000;
+stations.meta.updatedAt = shift(-47 * hour);
+stations.data[0].rainObservedAt = shift(-94 * hour);
+assert.throws(risk, /rain observation 7301/);
+stations.meta.updatedAt = stamp;
+for (const ms of [-48 * hour, 23 * hour, 60001]) {
+  stations.data[0].rainObservedAt = shift(ms);
+  assert.throws(risk, /rain observation 7301/);
+}
+for (const ms of [-48 * hour + 1, 60000]) {
+  stations.data[0].rainObservedAt = shift(ms);
+  assert.equal(risk().length, 7);
+}
+stations.data[0].rainObservedAt = stamp;
 live.forecast[0].value = null;
 assert.throws(risk);
 live.forecast[0].value = 0;

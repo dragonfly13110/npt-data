@@ -401,6 +401,15 @@ export async function collectReports(now = new Date(), previousDir) {
   };
 }
 
+function previousDirectory(output, bulletinsOnly) {
+  const file = bulletinsOnly
+    ? 'public_pest_bulletins.json'
+    : 'public_outbreak_reports.json';
+  return fs.existsSync(path.join(output, file))
+    ? output
+    : path.resolve('data/bi');
+}
+
 export async function collectMarketOutbreaks(
   now = new Date(),
   { reportsOnly = false, bulletinsOnly = false, previousDir } = {}
@@ -450,6 +459,17 @@ if (
   path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)
 ) {
   if (process.argv.includes('--check')) {
+    const output = fs.mkdtempSync(path.join(os.tmpdir(), 'npt-bulletins-'));
+    try {
+      // The reports job runs first, before any new bulletins exist.
+      write(path.join(output, 'public_outbreak_reports.json'), {});
+      assert.equal(previousDirectory(output, true), path.resolve('data/bi'));
+      assert.equal(previousDirectory(output, false), output);
+      write(path.join(output, 'public_pest_bulletins.json'), {});
+      assert.equal(previousDirectory(output, true), output);
+    } finally {
+      fs.rmSync(output, { recursive: true, force: true });
+    }
     assert.equal(
       reportDate('สถานการณ์การระบาดศัตรูข้าว วันที่ 23 กันยายน 2569'),
       '2026-09-23'
@@ -468,14 +488,11 @@ if (
     const output = path.resolve(
       outputIndex >= 0 ? process.argv[outputIndex + 1] : 'output/bi-pages'
     );
+    const bulletinsOnly = process.argv.includes('--bulletins-only');
     const tables = await collectMarketOutbreaks(new Date(), {
       reportsOnly: process.argv.includes('--reports-only'),
-      bulletinsOnly: process.argv.includes('--bulletins-only'),
-      previousDir: fs.existsSync(
-        path.join(output, 'public_outbreak_reports.json')
-      )
-        ? output
-        : path.resolve('data/bi'),
+      bulletinsOnly,
+      previousDir: previousDirectory(output, bulletinsOnly),
     });
     for (const table of Object.values(tables))
       assert(
