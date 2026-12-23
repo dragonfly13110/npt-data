@@ -3,7 +3,7 @@
   "table": "public_pest_bulletins",
   "status": "ready",
   "count": 30,
-  "fetchedAt": "2026-12-23T08:47:27.326Z",
+  "fetchedAt": "2026-12-23T17:16:49.487Z",
   "data": [
     {
       "agency": "กรมวิชาการเกษตร",
@@ -165,7 +165,7 @@
       "crop": "ข้าว",
       "detail": null,
       "area_rai": 6686,
-      "source_url": "https://www.moac.go.th/warning-files-482991791051"
+      "source_url": "https://www.moac.go.th/warning-files-482991791059"
     },
     {
       "agency": "กระทรวงเกษตรฯ",
@@ -174,7 +174,7 @@
       "crop": "มะพร้าว",
       "detail": null,
       "area_rai": 37437.94,
-      "source_url": "https://www.moac.go.th/warning-files-482991791051"
+      "source_url": "https://www.moac.go.th/warning-files-482991791059"
     },
     {
       "agency": "กระทรวงเกษตรฯ",
@@ -183,7 +183,7 @@
       "crop": "ปาล์มน้ำมัน",
       "detail": null,
       "area_rai": 18659.5,
-      "source_url": "https://www.moac.go.th/warning-files-482991791051"
+      "source_url": "https://www.moac.go.th/warning-files-482991791059"
     },
     {
       "agency": "กระทรวงเกษตรฯ",
@@ -192,7 +192,7 @@
       "crop": "ยางพารา",
       "detail": null,
       "area_rai": 251491.95,
-      "source_url": "https://www.moac.go.th/warning-files-482991791051"
+      "source_url": "https://www.moac.go.th/warning-files-482991791059"
     },
     {
       "agency": "กระทรวงเกษตรฯ",
@@ -201,7 +201,7 @@
       "crop": "กาแฟ",
       "detail": null,
       "area_rai": 2111.29,
-      "source_url": "https://www.moac.go.th/warning-files-482991791051"
+      "source_url": "https://www.moac.go.th/warning-files-482991791059"
     },
     {
       "agency": "กระทรวงเกษตรฯ",
@@ -210,7 +210,7 @@
       "crop": "มันสำปะหลัง",
       "detail": null,
       "area_rai": 928529.23,
-      "source_url": "https://www.moac.go.th/warning-files-482991791051"
+      "source_url": "https://www.moac.go.th/warning-files-482991791059"
     },
     {
       "agency": "กระทรวงเกษตรฯ",
@@ -219,7 +219,7 @@
       "crop": "อ้อย",
       "detail": null,
       "area_rai": 40759.87,
-      "source_url": "https://www.moac.go.th/warning-files-482991791051"
+      "source_url": "https://www.moac.go.th/warning-files-482991791059"
     },
     {
       "agency": "กระทรวงเกษตรฯ",
@@ -228,7 +228,7 @@
       "crop": "ข้าวโพด",
       "detail": null,
       "area_rai": 298.3,
-      "source_url": "https://www.moac.go.th/warning-files-482991791051"
+      "source_url": "https://www.moac.go.th/warning-files-482991791059"
     },
     {
       "agency": "กระทรวงเกษตรฯ",
@@ -237,7 +237,7 @@
       "crop": "สับปะรด",
       "detail": null,
       "area_rai": 217.5,
-      "source_url": "https://www.moac.go.th/warning-files-482991791051"
+      "source_url": "https://www.moac.go.th/warning-files-482991791059"
     },
     {
       "agency": "กระทรวงเกษตรฯ",
@@ -246,7 +246,7 @@
       "crop": "ทุเรียน",
       "detail": null,
       "area_rai": 15394.19,
-      "source_url": "https://www.moac.go.th/warning-files-482991791051"
+      "source_url": "https://www.moac.go.th/warning-files-482991791059"
     },
     {
       "agency": "กระทรวงเกษตรฯ",
@@ -255,7 +255,7 @@
       "crop": "เงาะ",
       "detail": null,
       "area_rai": 882.25,
-      "source_url": "https://www.moac.go.th/warning-files-482991791051"
+      "source_url": "https://www.moac.go.th/warning-files-482991791059"
     },
     {
       "agency": "กระทรวงเกษตรฯ",
@@ -264,7 +264,7 @@
       "crop": "มังคุด",
       "detail": null,
       "area_rai": 2257.05,
-      "source_url": "https://www.moac.go.th/warning-files-482991791051"
+      "source_url": "https://www.moac.go.th/warning-files-482991791059"
     },
     {
       "agency": "กระทรวงเกษตรฯ",
@@ -273,7 +273,7 @@
       "crop": "ลำไย",
       "detail": null,
       "area_rai": 1562.25,
-      "source_url": "https://www.moac.go.th/warning-files-482991791051"
+      "source_url": "https://www.moac.go.th/warning-files-482991791059"
     }
   ]
 }
