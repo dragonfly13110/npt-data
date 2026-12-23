@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "table": "public_outbreak_reports",
   "status": "ready",
-  "count": 24,
-  "fetchedAt": "2026-12-22T17:33:36.523Z",
+  "count": 20,
+  "fetchedAt": "2026-12-23T08:46:25.808Z",
   "data": [
     {
       "report_id": "14977",
@@ -58,17 +58,6 @@
       "source_modified_at": "2026-10-20T11:22:13",
       "source_url": "https://ppsf.doae.go.th/wp-content/uploads/2026/10/SUMCrop_pest-2569_10_14.pdf",
       "report_url": "https://ppsf.doae.go.th/%e0%b8%aa%e0%b8%96%e0%b8%b2%e0%b8%99%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b8%93%e0%b9%8c%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2%e0%b8%94%e0%b8%a8%e0%b8%b1%e0%b8%95%e0%b8%a3-482/",
-      "spatial_scope": "รายงานส่วนกลาง รวมจังหวัดที่รายงาน ระดับประเทศ"
-    },
-    {
-      "report_id": "13821",
-      "report_group": "พืชไร่",
-      "report_date": "2026-09-23",
-      "title": "สถานการณ์การระบาดศัตรูพืชไร่ วันที่ 23 กันยายน 2569",
-      "published_at": "2026-10-14T22:59:22",
-      "source_modified_at": "2026-10-14T22:59:25",
-      "source_url": "https://ppsf.doae.go.th/wp-content/uploads/2026/10/SUMCrop_pest-2569_9_23.pdf",
-      "report_url": "https://ppsf.doae.go.th/%e0%b8%aa%e0%b8%96%e0%b8%b2%e0%b8%99%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b8%93%e0%b9%8c%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2%e0%b8%94%e0%b8%a8%e0%b8%b1%e0%b8%95%e0%b8%a3-478/",
       "spatial_scope": "รายงานส่วนกลาง รวมจังหวัดที่รายงาน ระดับประเทศ"
     },
     {
@@ -127,17 +116,6 @@
       "spatial_scope": "รายงานส่วนกลาง รวมจังหวัดที่รายงาน ระดับประเทศ"
     },
     {
-      "report_id": "13824",
-      "report_group": "ไม้ยืนต้น",
-      "report_date": "2026-09-23",
-      "title": "สถานการณ์การระบาดศัตรูไม้ยืนต้น วันที่ 23 กันยายน 2569",
-      "published_at": "2026-10-14T23:00:15",
-      "source_modified_at": "2026-10-14T23:00:17",
-      "source_url": "https://ppsf.doae.go.th/wp-content/uploads/2026/10/SUMTree_pest_2569_09_23.pdf",
-      "report_url": "https://ppsf.doae.go.th/%e0%b8%aa%e0%b8%96%e0%b8%b2%e0%b8%99%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b8%93%e0%b9%8c%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2%e0%b8%94%e0%b8%a8%e0%b8%b1%e0%b8%95%e0%b8%a3-479/",
-      "spatial_scope": "รายงานส่วนกลาง รวมจังหวัดที่รายงาน ระดับประเทศ"
-    },
-    {
       "report_id": "14979",
       "report_group": "ข้าว",
       "report_date": "2026-12-09",
@@ -193,17 +171,6 @@
       "spatial_scope": "รายงานส่วนกลาง รวมจังหวัดที่รายงาน ระดับประเทศ"
     },
     {
-      "report_id": "13827",
-      "report_group": "ข้าว",
-      "report_date": "2026-09-23",
-      "title": "สถานการณ์การระบาดศัตรูข้าว วันที่ 23 กันยายน 2569",
-      "published_at": "2026-10-14T23:00:59",
-      "source_modified_at": "2026-10-14T23:01:02",
-      "source_url": "https://ppsf.doae.go.th/wp-content/uploads/2026/10/SUMRice_pest_2569_09_23.pdf",
-      "report_url": "https://ppsf.doae.go.th/%e0%b8%aa%e0%b8%96%e0%b8%b2%e0%b8%99%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b8%93%e0%b9%8c%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2%e0%b8%94%e0%b8%a8%e0%b8%b1%e0%b8%95%e0%b8%a3-480/",
-      "spatial_scope": "รายงานส่วนกลาง รวมจังหวัดที่รายงาน ระดับประเทศ"
-    },
-    {
       "report_id": "14980",
       "report_group": "ไม้ผล",
       "report_date": "2026-12-09",
@@ -256,17 +223,6 @@
       "source_modified_at": "2026-10-20T11:25:35",
       "source_url": "https://ppsf.doae.go.th/wp-content/uploads/2026/10/SUMFruit-tree_pest__2569_10_14.pdf",
       "report_url": "https://ppsf.doae.go.th/%e0%b8%aa%e0%b8%96%e0%b8%b2%e0%b8%99%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b8%93%e0%b9%8c%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2%e0%b8%94%e0%b8%a8%e0%b8%b1%e0%b8%95%e0%b8%a3-485/",
-      "spatial_scope": "รายงานส่วนกลาง รวมจังหวัดที่รายงาน ระดับประเทศ"
-    },
-    {
-      "report_id": "13830",
-      "report_group": "ไม้ผล",
-      "report_date": "2026-09-23",
-      "title": "สถานการณ์การระบาดศัตรูไม้ผล วันที่ 23 กันยายน 2569",
-      "published_at": "2026-10-14T23:01:41",
-      "source_modified_at": "2026-10-14T23:01:43",
-      "source_url": "https://ppsf.doae.go.th/wp-content/uploads/2026/10/SUMFruit-tree_pest__2569_9_23.pdf",
-      "report_url": "https://ppsf.doae.go.th/%e0%b8%aa%e0%b8%96%e0%b8%b2%e0%b8%99%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b8%93%e0%b9%8c%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2%e0%b8%94%e0%b8%a8%e0%b8%b1%e0%b8%95%e0%b8%a3-481/",
       "spatial_scope": "รายงานส่วนกลาง รวมจังหวัดที่รายงาน ระดับประเทศ"
     }
   ]
