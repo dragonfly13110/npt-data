@@ -3,7 +3,7 @@
   "table": "public_reported_outbreaks",
   "status": "ready",
   "count": 391,
-  "fetchedAt": "2026-12-23T17:16:00.725Z",
+  "fetchedAt": "2026-12-24T17:16:13.390Z",
   "data": [
     {
       "report_id": "14977",
