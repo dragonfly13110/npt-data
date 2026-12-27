@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-26T16:21:30.120Z",
+  "fetchedAt": "2026-12-27T08:49:40.113Z",
   "tables": [
     {
       "table": "farmer_registry",
@@ -538,15 +538,15 @@
       "table": "public_agricultural_prices",
       "title": "ราคาพืชเกษตรและไม้ดอกนครปฐม · มาตรฐานรัฐ + เอกชนทางเลือก",
       "status": "ready",
-      "count": 7381,
-      "fetchedAt": "2026-12-26T16:22:31.699Z",
-      "dataAsOf": "2026-12-26",
-      "dataAsOfLabel": "2026-12-26",
+      "count": 7234,
+      "fetchedAt": "2026-12-27T08:50:31.634Z",
+      "dataAsOf": "2026-12-27",
+      "dataAsOfLabel": "2026-12-27",
       "updateFrequency": "ตรวจต้นทางรายวัน",
       "freshnessStatus": "ตรวจวันที่ต้นทาง ไม่ใช่วันดึงสำเนา",
       "scope": "รับซื้อ (สศก.) · ขายส่ง/ปลีก (กรมการค้าภายใน) · เอกชนทางเลือก (สี่มุมเมือง)",
-      "bytes": 9717747,
-      "sha256": "250fae199bb5f6ed8a7f62c7f337aaab43fd901f4c3562cca124c1390923131c"
+      "bytes": 9528953,
+      "sha256": "6741e9cc364492876e009b7f80191e1dec2c709ae228bbe153d5d495d48cac87"
     },
     {
       "table": "public_flood_monitor",
@@ -577,74 +577,74 @@
       "sha256": "69ad0440caa9b30b92cca5e02a3e8b8f74f3c291097a0469acfd4bb4f2bc43e2"
     },
     {
-      "table": "public_soil_water",
-      "title": "ความชื้นดินและ ET₀ จากแบบจำลอง",
-      "count": 98,
-      "status": "ready",
-      "fetchedAt": "2026-12-23T08:46:09.235Z",
-      "dataAsOf": "2026-12-29",
-      "dataAsOfLabel": "2026-12-29",
-      "updateFrequency": "ตรวจต้นทางตามรอบส่งออก",
-      "freshnessStatus": "ตรวจวันข้อมูลและข้อจำกัดในหน้า BI",
-      "scope": "ข้อมูลสรุปนครปฐม ไม่มีข้อมูลรายบุคคล",
-      "bytes": 42015,
-      "sha256": "ca27b6946f36f36053878dfcb1c04fc3a045ec397e1bd2e831dd615191bb3f69"
-    },
-    {
       "table": "public_risk_7d",
       "title": "ฝนย้อนหลังและพยากรณ์ 7 วันสำหรับคะแนนอุทกภัยรายอำเภอ",
       "count": 7,
       "status": "ready",
-      "fetchedAt": "2026-12-26T16:20:55.236Z",
-      "dataAsOf": "2026-12-26T16:20:55.596Z",
-      "dataAsOfLabel": "2026-12-26T16:20:55.596Z",
+      "fetchedAt": "2026-12-27T08:49:16.831Z",
+      "dataAsOf": "2026-12-27T08:49:17.491Z",
+      "dataAsOfLabel": "2026-12-27T08:49:17.491Z",
       "updateFrequency": "ตรวจต้นทางตามรอบส่งออก",
       "freshnessStatus": "ตรวจวันข้อมูลและข้อจำกัดในหน้า BI",
       "scope": "ข้อมูลสรุปนครปฐม ไม่มีข้อมูลรายบุคคล",
-      "bytes": 2389,
-      "sha256": "54d644f55073da4c378429b4ea27848c6e086fa31982cb06d58c101a6fd53619"
+      "bytes": 2376,
+      "sha256": "01957e6a8cb7e0212e368a39a4b889f20398e6610f877168fa7d645e8ff9b1bb"
+    },
+    {
+      "table": "public_soil_water",
+      "title": "ความชื้นดินและ ET₀ จากแบบจำลอง",
+      "count": 98,
+      "status": "ready",
+      "fetchedAt": "2026-12-27T08:49:16.831Z",
+      "dataAsOf": "2027-01-02",
+      "dataAsOfLabel": "2027-01-02",
+      "updateFrequency": "ตรวจต้นทางตามรอบส่งออก",
+      "freshnessStatus": "ตรวจวันข้อมูลและข้อจำกัดในหน้า BI",
+      "scope": "ข้อมูลสรุปนครปฐม ไม่มีข้อมูลรายบุคคล",
+      "bytes": 41960,
+      "sha256": "e718162bd94695ed3993b0bc5e45b31603d677924b44904868a50ba1f00f942e"
     },
     {
       "table": "public_outbreak_reports",
       "title": "เอกสารรายงานการระบาดศัตรูพืช กรมส่งเสริมการเกษตร",
       "status": "ready",
       "count": 20,
-      "fetchedAt": "2026-12-26T16:21:30.178Z",
+      "fetchedAt": "2026-12-27T08:49:40.153Z",
       "dataAsOf": "2026-12-09",
       "dataAsOfLabel": "2026-12-09",
       "updateFrequency": "ตรวจเอกสารรายวัน เผยแพร่ตามรอบกรมฯ",
       "freshnessStatus": "ตรวจวันที่ต้นทาง ไม่ใช่วันดึงสำเนา",
       "scope": "รายงานส่วนกลาง รวมจังหวัดที่รายงาน",
       "bytes": 17651,
-      "sha256": "1de10d15bdc45a4c9c49bb740dd9d3a1fa50a5541d7f33c7c3addc462fa07b0f"
+      "sha256": "265920ecb3a1d14116e6bce59aa7817b610c093b080131d9fc93cdf53283ab15"
     },
     {
       "table": "public_reported_outbreaks",
       "title": "พื้นที่ระบาดตามรายงานส่วนกลาง รวมจังหวัดที่รายงาน",
       "status": "ready",
       "count": 391,
-      "fetchedAt": "2026-12-26T16:21:30.178Z",
+      "fetchedAt": "2026-12-27T08:49:40.153Z",
       "dataAsOf": "2026-12-09",
       "dataAsOfLabel": "2026-12-09",
       "updateFrequency": "ตรวจเอกสารรายวัน เผยแพร่ตามรอบกรมฯ",
       "freshnessStatus": "ตรวจวันที่ต้นทาง ไม่ใช่วันดึงสำเนา",
       "scope": "รายงานส่วนกลาง รวมจังหวัดที่รายงาน",
       "bytes": 365676,
-      "sha256": "937c9993eb7079553b1388b47cf460c94a7a6b322577f9226db814b2def387bd"
+      "sha256": "7c729c275dd481b160613d07aea19cac8e3cb16a41ea740764b4c9628b3d1d31"
     },
     {
       "table": "public_pest_bulletins",
       "title": "คำเตือนกรมวิชาการเกษตรและรายงานรายพืชของกระทรวงเกษตรฯ",
       "status": "ready",
       "count": 30,
-      "fetchedAt": "2026-12-26T16:22:21.615Z",
+      "fetchedAt": "2026-12-27T08:50:23.968Z",
       "dataAsOf": "2026-12-23",
       "dataAsOfLabel": "2026-12-23",
       "updateFrequency": "ตรวจเอกสารรายวัน เผยแพร่ตามรอบกรมฯ",
       "freshnessStatus": "ตรวจวันที่ต้นทาง ไม่ใช่วันดึงสำเนา",
       "scope": "คำเตือนล่วงหน้าและยอดรายพืชระดับประเทศ แยกจากพื้นที่รายศัตรูพืช",
       "bytes": 10793,
-      "sha256": "01af661d5c069b2cd06b9127520da481a71014c7deb33c954e55d2e11e2e8ae9"
+      "sha256": "b4dd97c9448a338ff32004f0a80f8838a5d173b40b6b753d2decdc85d58fcfbd"
     }
   ]
 }
