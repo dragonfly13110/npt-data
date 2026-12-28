@@ -2,125 +2,133 @@
   "schemaVersion": 1,
   "table": "public_daily_briefing",
   "status": "ready",
-  "fetchedAt": "2026-12-27T22:30:37.185Z",
-  "date": "2026-12-28",
-  "model": "gpt-6-luna",
+  "fetchedAt": "2026-12-28T20:51:28.776Z",
+  "date": "2026-12-29",
+  "model": "gemini-helium+fallback",
   "generationMethod": "ai",
   "sectionResults": [
     {
       "topic": "ภาพรวม",
       "method": "ai",
-      "model": "gpt-6-luna",
-      "attempts": 1
+      "model": "gemini-helium",
+      "attempts": 2,
+      "inputHash": "4967757cb08953151a18c6d908120b1a5539b33c712ebd768cb28bb4f92006c9"
     },
     {
       "topic": "น้ำ",
       "method": "ai",
-      "model": "gpt-6-luna",
-      "attempts": 1
+      "model": "gemini-3.5-flash-lite",
+      "attempts": 3,
+      "inputHash": "f2d59dcf41f74dc567b891ec0ed95a26fe3efe129662f9c1558932af98c13785"
     },
     {
       "topic": "อากาศและฝน",
       "method": "ai",
-      "model": "gpt-6-luna",
-      "attempts": 1
+      "model": "gemini-helium",
+      "attempts": 2,
+      "inputHash": "5cce9dc06a061fabbae1546d24fb751c484f2376266f542d4bf9cc50f5f301bf"
     },
     {
       "topic": "โรคและแมลง",
       "method": "ai",
-      "model": "gpt-6-luna",
-      "attempts": 1
+      "model": "gemini-helium",
+      "attempts": 1,
+      "inputHash": "2d3916e4add775fcf98a5e2dfaa92c0428a222141cb9c87bb9ee498f58b4d9b1"
     },
     {
       "topic": "จุดความร้อน",
       "method": "ai",
-      "model": "gpt-6-luna",
-      "attempts": 1
+      "model": "gemini-helium",
+      "attempts": 1,
+      "inputHash": "cd184bfa1007de12a375cf5e80c62dd8d02058d09f0d55dfc504024c42e120d8"
     },
     {
       "topic": "ทะเบียนเกษตรกร",
       "method": "ai",
-      "model": "gpt-6-luna",
-      "attempts": 1
+      "model": "gemini-helium",
+      "attempts": 1,
+      "inputHash": "d7a496c850c577ad599147d9abfdbaa0a2725c9e956e258a05bf38b403f88bb6"
     },
     {
       "topic": "การวาดแปลง",
       "method": "ai",
-      "model": "gpt-6-luna",
-      "attempts": 1
+      "model": "gemini-helium",
+      "attempts": 2,
+      "inputHash": "7c8ca01078fac80ae33d2c63fe0b672fc9486bb9bc28503a5cd302e62f3190ae"
     },
     {
       "topic": "มาตรฐานสินค้า",
       "method": "ai",
-      "model": "gpt-6-luna",
-      "attempts": 1
+      "model": "gemini-3.5-flash-lite",
+      "attempts": 3,
+      "inputHash": "8e2b6c86a810639a39f2e13cafebee1ac332a899b20d8a8f2956b5ea81dfa2fa"
     }
   ],
   "backfilled": false,
   "promptVersion": "bi-daily-v11",
-  "inputHash": "a3d3fd3ff5b1c15cd114a926010d44c59936a1fe7fcac8cea2f1aec1947ad922",
-  "sourceSnapshotFetchedAt": "2026-12-27T16:59:09.675Z",
+  "inputHash": "e1e8b92c5e36d4c4dc522a57d01c3114f2c1c07fe6c3336295169ee4892f0068",
+  "sourceSnapshotFetchedAt": "2026-12-28T20:49:58.779Z",
   "sources": [
     {
       "table": "public_water",
       "count": 11,
-      "sha256": "59d2a7444902bab3a82b5b04032c24fc176c6918ed4bc57bb4ab066679f95442",
-      "fetchedAt": "2026-12-27T16:57:14.846Z"
+      "sha256": "bf86a1df5980de2caf46e227161545e72be4a03a384350b8d9c5d5e67d55c473",
+      "fetchedAt": "2026-12-28T20:48:17.925Z"
     },
     {
       "table": "public_weather",
-      "count": 91,
-      "sha256": "0a0dee6b4345cdddb466130496fa0210dcce6c84312ce0996eca64af9c9d7572",
-      "fetchedAt": "2026-12-27T16:57:14.846Z"
+      "count": 92,
+      "sha256": "2de4274eca9fff26f063b63f9213d4a9968a3b13d36c2728cddaa9aa95f8af39",
+      "fetchedAt": "2026-12-28T20:48:17.925Z"
     },
     {
       "table": "public_rain_forecast",
       "count": 49,
-      "sha256": "3a1b0b21690952718e3e5b1ac9af1e76427cb9f3b1771103b8e378455af776f6",
-      "fetchedAt": "2026-12-27T16:57:14.846Z"
+      "sha256": "737900134f59019bfc8e903a7276d381ccf9af6679436037ac0fcf10c8834481",
+      "fetchedAt": "2026-12-28T20:48:17.925Z"
     },
     {
       "table": "public_disease_reports",
-      "count": 188,
-      "sha256": "7fd540fcf5466e7d4563bb4008f4ddcdcfccb5cedde318436cf5a029946fadf7",
-      "fetchedAt": "2026-12-27T16:57:14.846Z"
+      "count": 189,
+      "sha256": "b8861d3e66cfe0f00f5f89c668617db08f144137c524ee70220c7695aec585c2",
+      "fetchedAt": "2026-12-28T20:48:17.925Z"
     },
     {
       "table": "public_disease_watch",
-      "count": 935,
-      "sha256": "954b88fb429485760e4ad7505c19bf4fd7eb893467f2ea3a928c5a5ff2619be0",
-      "fetchedAt": "2026-12-27T16:57:14.846Z"
+      "count": 940,
+      "sha256": "2ee517cef10ce10ce0458f029691225201dfd405c98d0aa6903980ff550e1bfd",
+      "fetchedAt": "2026-12-28T20:48:17.925Z"
     },
     {
       "table": "public_hotspots",
-      "count": 1152,
-      "sha256": "39bc605afa0141bb907a65bacaf1b16bfe8e8eace116fa3f5161fd8c90e6de0f",
-      "fetchedAt": "2026-12-27T16:57:14.846Z"
+      "count": 1153,
+      "sha256": "bc7c8aedc164dbd842786a0f35872950d5867182875b376338b25781d3e0090e",
+      "fetchedAt": "2026-12-28T20:48:17.925Z"
     },
     {
       "table": "farmer_registry",
       "count": 16,
-      "sha256": "4381f61a888fa3c0cf00f7ab7b61332ad9e73aab6f1c39b19b02d045928fe378",
-      "fetchedAt": "2026-12-27T16:57:14.846Z"
+      "sha256": "6eec39c1e843c18c5182126e6e7fec4e84354ff6705fbea7817b7d95074d65d1",
+      "fetchedAt": "2026-12-28T20:48:17.925Z"
     },
     {
       "table": "geoplots_parcel_progress",
       "count": 7,
-      "sha256": "8e8aa77ae7ed076658b10907c73573b90d2f7658ccd2d37f31450353876c0f6d",
-      "fetchedAt": "2026-12-27T16:57:14.846Z"
+      "sha256": "cbca7f283ab14664ceb2410ddcd2df200d6d3de8da154e10bd213dcf869408c8",
+      "fetchedAt": "2026-12-28T20:48:17.925Z"
     },
     {
       "table": "certifications",
       "count": 5640,
-      "sha256": "cd17a95869452956a2f4031e49a55ad56951311382c3bffa405b5578e236f62e",
-      "fetchedAt": "2026-12-27T16:57:14.846Z"
+      "sha256": "9f8c480f5ff176e56dd4d6479cde702701d5ed5a338bf93fedb47386924a0ebc",
+      "fetchedAt": "2026-12-28T20:48:17.925Z"
     }
   ],
   "evidence": [
     {
       "id": "water",
       "topic": "น้ำ",
-      "date": "2026-12-27T16:50:00.000Z",
+      "date": "2026-12-28T20:40:00.000Z",
       "tables": [
         "public_water"
       ],
@@ -135,128 +143,102 @@
           {
             "station_name": "วัดบางไผ่นารถ",
             "district": "บางเลน",
-            "observed_at": "2026-12-27T15:00:00.000Z",
-            "water_level": 1.92,
+            "observed_at": "2026-12-28T15:00:00.000Z",
+            "water_level": 1.86,
             "unit": "m(MSL)",
             "status_label": "สูงกว่าตลิ่ง",
             "quality_flag": null,
-            "source": "ThaiWater (สสน.)",
-            "observed_thai": "2026-12-27T22:00",
-            "bank_msl": 1.8,
-            "bank_difference_cm": 12
+            "source": "ThaiWater (สสน.)"
           },
           {
             "station_name": "หน้าที่ว่าการอำเภอ",
             "district": "นครชัยศรี",
-            "observed_at": "2026-12-27T15:00:00.000Z",
-            "water_level": 1.35,
+            "observed_at": "2026-12-28T15:00:00.000Z",
+            "water_level": 1.27,
             "unit": "m(MSL)",
             "status_label": "ไม่สูงกว่าตลิ่ง",
             "quality_flag": null,
-            "source": "ThaiWater (สสน.)",
-            "observed_thai": "2026-12-27T22:00",
-            "bank_msl": 1.5,
-            "bank_difference_cm": -15
+            "source": "ThaiWater (สสน.)"
           },
           {
             "station_name": "รร.บ้านสามพราน",
             "district": "สามพราน",
-            "observed_at": "2026-12-27T15:00:00.000Z",
-            "water_level": 1.09,
+            "observed_at": "2026-12-28T15:00:00.000Z",
+            "water_level": 1.12,
             "unit": "m(MSL)",
             "status_label": "ไม่สูงกว่าตลิ่ง",
             "quality_flag": null,
-            "source": "ThaiWater (สสน.)",
-            "observed_thai": "2026-12-27T22:00",
-            "bank_msl": 1.5,
-            "bank_difference_cm": -41
-          },
-          {
-            "station_name": "สะพานนครชัยศรี",
-            "district": "นครชัยศรี",
-            "observed_at": "2026-12-27T16:40:00.000Z",
-            "water_level": 1.13,
-            "unit": "m(MSL)",
-            "status_label": "ไม่สูงกว่าตลิ่ง",
-            "quality_flag": null,
-            "source": "ThaiWater (สสน.)",
-            "observed_thai": "2026-12-27T23:40",
-            "bank_msl": 1.95,
-            "bank_difference_cm": -82
+            "source": "ThaiWater (สสน.)"
           },
           {
             "station_name": "บางเลน",
             "district": "บางเลน",
-            "observed_at": "2026-12-27T16:40:00.000Z",
-            "water_level": 1.28,
+            "observed_at": "2026-12-28T20:30:00.000Z",
+            "water_level": 1.12,
             "unit": "m(MSL)",
             "status_label": "ไม่สูงกว่าตลิ่ง",
             "quality_flag": null,
-            "source": "ThaiWater (สสน.)",
-            "observed_thai": "2026-12-27T23:40",
-            "bank_msl": 2.21,
-            "bank_difference_cm": -93
+            "source": "ThaiWater (สสน.)"
+          },
+          {
+            "station_name": "สะพานนครชัยศรี",
+            "district": "นครชัยศรี",
+            "observed_at": "2026-12-28T20:30:00.000Z",
+            "water_level": 0.78,
+            "unit": "m(MSL)",
+            "status_label": "ไม่สูงกว่าตลิ่ง",
+            "quality_flag": null,
+            "source": "ThaiWater (สสน.)"
           },
           {
             "station_name": "ศาลาดิน",
             "district": "พุทธมณฑล",
-            "observed_at": "2026-12-27T10:40:00.000Z",
-            "water_level": 0.72,
+            "observed_at": "2026-12-28T10:50:00.000Z",
+            "water_level": 0.73,
             "unit": "m(MSL)",
             "status_label": "ไม่สูงกว่าตลิ่ง",
             "quality_flag": null,
-            "source": "ThaiWater (สสน.)",
-            "observed_thai": "2026-12-27T17:40",
-            "bank_msl": 2.31,
-            "bank_difference_cm": -159
+            "source": "ThaiWater (สสน.)"
           },
           {
             "station_name": "คลองนราภิรมย์ (บางเลน)",
             "district": "บางเลน",
-            "observed_at": "2026-12-27T16:40:00.000Z",
-            "water_level": 1.62,
+            "observed_at": "2026-12-28T20:30:00.000Z",
+            "water_level": 1.6,
             "unit": "m(MSL)",
             "status_label": "ไม่สูงกว่าตลิ่ง",
             "quality_flag": null,
-            "source": "ThaiWater (สสน.)",
-            "observed_thai": "2026-12-27T23:40",
-            "bank_msl": 3.96,
-            "bank_difference_cm": -234
+            "source": "ThaiWater (สสน.)"
           },
           {
             "station_name": "โรงเรียนวัดบางปลา",
             "district": "บางเลน",
-            "observed_at": "2026-12-27T16:00:00.000Z",
-            "water_level": 1.82,
+            "observed_at": "2026-12-28T19:00:00.000Z",
+            "water_level": 1.69,
             "unit": "m(MSL)",
             "status_label": "ไม่มีเกณฑ์ตลิ่ง",
             "quality_flag": null,
-            "source": "ThaiWater (สสน.)",
-            "observed_thai": "2026-12-27T23:00"
+            "source": "ThaiWater (สสน.)"
           },
           {
             "station_name": "ปตร.คลองทวีวัฒนา",
             "district": "พุทธมณฑล",
-            "observed_at": "2026-12-27T16:50:00.000Z",
-            "water_level": 0.69,
+            "observed_at": "2026-12-28T20:40:00.000Z",
+            "water_level": 0.68,
             "unit": "m(MSL)",
             "status_label": "ไม่สูงกว่าตลิ่ง",
             "quality_flag": null,
-            "source": "สำนักการระบายน้ำ / สสน.",
-            "observed_thai": "2026-12-27T23:50",
-            "bank_msl": 1.98,
-            "bank_difference_cm": -129
+            "source": "สำนักการระบายน้ำ / สสน."
           }
         ],
         "staleOrUndatedStations": 2,
-        "note": "ใช้ค่าที่มีเวลาตรวจวัดภายใน 48 ชั่วโมงเท่านั้น สถานีที่เก่าหรือไม่มีเวลาไม่นับเป็นสถานการณ์ปัจจุบัน ไม่เปรียบเทียบระดับน้ำต่างหน่วยหรือระดับอ้างอิง และไม่เติมค่าที่ขาด",
-        "inventory": 11
+        "note": "ใช้ค่าที่มีเวลาตรวจวัดภายใน 48 ชั่วโมงเท่านั้น สถานีที่เก่าหรือไม่มีเวลาไม่นับเป็นสถานการณ์ปัจจุบัน ไม่เปรียบเทียบระดับน้ำต่างหน่วยหรือระดับอ้างอิง และไม่เติมค่าที่ขาด"
       }
     },
     {
       "id": "weather",
       "topic": "อากาศและฝน",
-      "date": "2026-12-27",
+      "date": "2026-12-29",
       "tables": [
         "public_weather",
         "public_rain_forecast"
@@ -264,30 +246,12 @@
       "facts": {
         "weather": [
           {
-            "date": "2026-12-21",
-            "temperature_avg_c": 25.5,
-            "temperature_min_c": 23.1,
-            "temperature_max_c": 28.7,
-            "rain_mm": 0,
-            "source_updated_at": "2026-12-27T16:57:14.846Z",
-            "area_scope": "ข้อมูลชุดจังหวัดจาก Open-Meteo มีทั้งย้อนหลังและคาดการณ์ ไม่ใช่สถานีตรวจวัดหรือรายแปลง"
-          },
-          {
-            "date": "2026-12-22",
-            "temperature_avg_c": 25.1,
-            "temperature_min_c": 20.9,
-            "temperature_max_c": 29.9,
-            "rain_mm": 0,
-            "source_updated_at": "2026-12-27T16:57:14.846Z",
-            "area_scope": "ข้อมูลชุดจังหวัดจาก Open-Meteo มีทั้งย้อนหลังและคาดการณ์ ไม่ใช่สถานีตรวจวัดหรือรายแปลง"
-          },
-          {
             "date": "2026-12-23",
             "temperature_avg_c": 26,
             "temperature_min_c": 21.2,
             "temperature_max_c": 31.4,
             "rain_mm": 0,
-            "source_updated_at": "2026-12-27T16:57:14.846Z",
+            "source_updated_at": "2026-12-28T20:48:17.925Z",
             "area_scope": "ข้อมูลชุดจังหวัดจาก Open-Meteo มีทั้งย้อนหลังและคาดการณ์ ไม่ใช่สถานีตรวจวัดหรือรายแปลง"
           },
           {
@@ -296,7 +260,7 @@
             "temperature_min_c": 21.5,
             "temperature_max_c": 31.7,
             "rain_mm": 0,
-            "source_updated_at": "2026-12-27T16:57:14.846Z",
+            "source_updated_at": "2026-12-28T20:48:17.925Z",
             "area_scope": "ข้อมูลชุดจังหวัดจาก Open-Meteo มีทั้งย้อนหลังและคาดการณ์ ไม่ใช่สถานีตรวจวัดหรือรายแปลง"
           },
           {
@@ -305,7 +269,7 @@
             "temperature_min_c": 23.1,
             "temperature_max_c": 32.3,
             "rain_mm": 0,
-            "source_updated_at": "2026-12-27T16:57:14.846Z",
+            "source_updated_at": "2026-12-28T20:48:17.925Z",
             "area_scope": "ข้อมูลชุดจังหวัดจาก Open-Meteo มีทั้งย้อนหลังและคาดการณ์ ไม่ใช่สถานีตรวจวัดหรือรายแปลง"
           },
           {
@@ -314,7 +278,7 @@
             "temperature_min_c": 24.3,
             "temperature_max_c": 30.2,
             "rain_mm": 0,
-            "source_updated_at": "2026-12-27T16:57:14.846Z",
+            "source_updated_at": "2026-12-28T20:48:17.925Z",
             "area_scope": "ข้อมูลชุดจังหวัดจาก Open-Meteo มีทั้งย้อนหลังและคาดการณ์ ไม่ใช่สถานีตรวจวัดหรือรายแปลง"
           },
           {
@@ -323,111 +287,31 @@
             "temperature_min_c": 20.4,
             "temperature_max_c": 27.2,
             "rain_mm": 0,
-            "source_updated_at": "2026-12-27T16:57:14.846Z",
+            "source_updated_at": "2026-12-28T20:48:17.925Z",
+            "area_scope": "ข้อมูลชุดจังหวัดจาก Open-Meteo มีทั้งย้อนหลังและคาดการณ์ ไม่ใช่สถานีตรวจวัดหรือรายแปลง"
+          },
+          {
+            "date": "2026-12-28",
+            "temperature_avg_c": 22.8,
+            "temperature_min_c": 18.6,
+            "temperature_max_c": 27.6,
+            "rain_mm": 0,
+            "source_updated_at": "2026-12-28T20:48:17.925Z",
+            "area_scope": "ข้อมูลชุดจังหวัดจาก Open-Meteo มีทั้งย้อนหลังและคาดการณ์ ไม่ใช่สถานีตรวจวัดหรือรายแปลง"
+          },
+          {
+            "date": "2026-12-29",
+            "temperature_avg_c": 23,
+            "temperature_min_c": 17.9,
+            "temperature_max_c": 28.5,
+            "rain_mm": 0,
+            "source_updated_at": "2026-12-28T20:48:17.925Z",
             "area_scope": "ข้อมูลชุดจังหวัดจาก Open-Meteo มีทั้งย้อนหลังและคาดการณ์ ไม่ใช่สถานีตรวจวัดหรือรายแปลง"
           }
         ],
         "rain": [
           {
             "district": "เมืองนครปฐม",
-            "forecast_at": "2026-12-27T07:00:00+07:00",
-            "rain_mm": 0,
-            "unit": "mm",
-            "source": "TMD NWP + ECMWF IFS HRES 9km (ensemble)"
-          },
-          {
-            "district": "กำแพงแสน",
-            "forecast_at": "2026-12-27T07:00:00+07:00",
-            "rain_mm": 0,
-            "unit": "mm",
-            "source": "TMD NWP + ECMWF IFS HRES 9km (ensemble)"
-          },
-          {
-            "district": "นครชัยศรี",
-            "forecast_at": "2026-12-27T07:00:00+07:00",
-            "rain_mm": 0,
-            "unit": "mm",
-            "source": "TMD NWP + ECMWF IFS HRES 9km (ensemble)"
-          },
-          {
-            "district": "ดอนตูม",
-            "forecast_at": "2026-12-27T07:00:00+07:00",
-            "rain_mm": 0,
-            "unit": "mm",
-            "source": "TMD NWP + ECMWF IFS HRES 9km (ensemble)"
-          },
-          {
-            "district": "บางเลน",
-            "forecast_at": "2026-12-27T07:00:00+07:00",
-            "rain_mm": 0,
-            "unit": "mm",
-            "source": "TMD NWP + ECMWF IFS HRES 9km (ensemble)"
-          },
-          {
-            "district": "สามพราน",
-            "forecast_at": "2026-12-27T07:00:00+07:00",
-            "rain_mm": 0,
-            "unit": "mm",
-            "source": "TMD NWP + ECMWF IFS HRES 9km (ensemble)"
-          },
-          {
-            "district": "พุทธมณฑล",
-            "forecast_at": "2026-12-27T07:00:00+07:00",
-            "rain_mm": 0,
-            "unit": "mm",
-            "source": "TMD NWP + ECMWF IFS HRES 9km (ensemble)"
-          },
-          {
-            "district": "เมืองนครปฐม",
-            "forecast_at": "2026-12-28T07:00:00+07:00",
-            "rain_mm": 0,
-            "unit": "mm",
-            "source": "TMD NWP + ECMWF IFS HRES 9km (ensemble)"
-          },
-          {
-            "district": "กำแพงแสน",
-            "forecast_at": "2026-12-28T07:00:00+07:00",
-            "rain_mm": 0,
-            "unit": "mm",
-            "source": "TMD NWP + ECMWF IFS HRES 9km (ensemble)"
-          },
-          {
-            "district": "นครชัยศรี",
-            "forecast_at": "2026-12-28T07:00:00+07:00",
-            "rain_mm": 0,
-            "unit": "mm",
-            "source": "TMD NWP + ECMWF IFS HRES 9km (ensemble)"
-          },
-          {
-            "district": "ดอนตูม",
-            "forecast_at": "2026-12-28T07:00:00+07:00",
-            "rain_mm": 0,
-            "unit": "mm",
-            "source": "TMD NWP + ECMWF IFS HRES 9km (ensemble)"
-          },
-          {
-            "district": "บางเลน",
-            "forecast_at": "2026-12-28T07:00:00+07:00",
-            "rain_mm": 0,
-            "unit": "mm",
-            "source": "TMD NWP + ECMWF IFS HRES 9km (ensemble)"
-          },
-          {
-            "district": "สามพราน",
-            "forecast_at": "2026-12-28T07:00:00+07:00",
-            "rain_mm": 0,
-            "unit": "mm",
-            "source": "TMD NWP + ECMWF IFS HRES 9km (ensemble)"
-          },
-          {
-            "district": "พุทธมณฑล",
-            "forecast_at": "2026-12-28T07:00:00+07:00",
-            "rain_mm": 0,
-            "unit": "mm",
-            "source": "TMD NWP + ECMWF IFS HRES 9km (ensemble)"
-          },
-          {
-            "district": "เมืองนครปฐม",
             "forecast_at": "2026-12-29T07:00:00+07:00",
             "rain_mm": 0,
             "unit": "mm",
@@ -668,6 +552,104 @@
             "district": "พุทธมณฑล",
             "forecast_at": "2027-01-02T07:00:00+07:00",
             "rain_mm": 0,
+            "unit": "mm",
+            "source": "TMD NWP + ECMWF IFS HRES 9km (ensemble)"
+          },
+          {
+            "district": "เมืองนครปฐม",
+            "forecast_at": "2027-01-03T07:00:00+07:00",
+            "rain_mm": 0,
+            "unit": "mm",
+            "source": "TMD NWP + ECMWF IFS HRES 9km (ensemble)"
+          },
+          {
+            "district": "กำแพงแสน",
+            "forecast_at": "2027-01-03T07:00:00+07:00",
+            "rain_mm": 0,
+            "unit": "mm",
+            "source": "TMD NWP + ECMWF IFS HRES 9km (ensemble)"
+          },
+          {
+            "district": "นครชัยศรี",
+            "forecast_at": "2027-01-03T07:00:00+07:00",
+            "rain_mm": 0,
+            "unit": "mm",
+            "source": "TMD NWP + ECMWF IFS HRES 9km (ensemble)"
+          },
+          {
+            "district": "ดอนตูม",
+            "forecast_at": "2027-01-03T07:00:00+07:00",
+            "rain_mm": 0.15,
+            "unit": "mm",
+            "source": "TMD NWP + ECMWF IFS HRES 9km (ensemble)"
+          },
+          {
+            "district": "บางเลน",
+            "forecast_at": "2027-01-03T07:00:00+07:00",
+            "rain_mm": 0,
+            "unit": "mm",
+            "source": "TMD NWP + ECMWF IFS HRES 9km (ensemble)"
+          },
+          {
+            "district": "สามพราน",
+            "forecast_at": "2027-01-03T07:00:00+07:00",
+            "rain_mm": 0.3,
+            "unit": "mm",
+            "source": "TMD NWP + ECMWF IFS HRES 9km (ensemble)"
+          },
+          {
+            "district": "พุทธมณฑล",
+            "forecast_at": "2027-01-03T07:00:00+07:00",
+            "rain_mm": 0,
+            "unit": "mm",
+            "source": "TMD NWP + ECMWF IFS HRES 9km (ensemble)"
+          },
+          {
+            "district": "เมืองนครปฐม",
+            "forecast_at": "2027-01-04T07:00:00+07:00",
+            "rain_mm": 0,
+            "unit": "mm",
+            "source": "TMD NWP + ECMWF IFS HRES 9km (ensemble)"
+          },
+          {
+            "district": "กำแพงแสน",
+            "forecast_at": "2027-01-04T07:00:00+07:00",
+            "rain_mm": 0,
+            "unit": "mm",
+            "source": "TMD NWP + ECMWF IFS HRES 9km (ensemble)"
+          },
+          {
+            "district": "นครชัยศรี",
+            "forecast_at": "2027-01-04T07:00:00+07:00",
+            "rain_mm": 0,
+            "unit": "mm",
+            "source": "TMD NWP + ECMWF IFS HRES 9km (ensemble)"
+          },
+          {
+            "district": "ดอนตูม",
+            "forecast_at": "2027-01-04T07:00:00+07:00",
+            "rain_mm": 0,
+            "unit": "mm",
+            "source": "TMD NWP + ECMWF IFS HRES 9km (ensemble)"
+          },
+          {
+            "district": "บางเลน",
+            "forecast_at": "2027-01-04T07:00:00+07:00",
+            "rain_mm": 0,
+            "unit": "mm",
+            "source": "TMD NWP + ECMWF IFS HRES 9km (ensemble)"
+          },
+          {
+            "district": "สามพราน",
+            "forecast_at": "2027-01-04T07:00:00+07:00",
+            "rain_mm": 0,
+            "unit": "mm",
+            "source": "TMD NWP + ECMWF IFS HRES 9km (ensemble)"
+          },
+          {
+            "district": "พุทธมณฑล",
+            "forecast_at": "2027-01-04T07:00:00+07:00",
+            "rain_mm": 0.3,
             "unit": "mm",
             "source": "TMD NWP + ECMWF IFS HRES 9km (ensemble)"
           }
@@ -678,58 +660,66 @@
     {
       "id": "disease",
       "topic": "โรคและแมลง",
-      "date": "2026-12-26",
+      "date": "2026-12-28",
       "tables": [
         "public_disease_reports",
         "public_disease_watch"
       ],
       "facts": {
-        "reportCount": 4,
+        "reportCount": 5,
         "byRisk": {
-          "ปานกลาง": 1,
-          "สูง": 3
+          "ปานกลาง": 4,
+          "สูง": 1
         },
         "reports": [
           {
+            "crop": "มะพร้าว",
+            "disease_name": "แมลงดำหนามมะพร้าว (ทำให้เกิดอาการมะพร้าวหัวหงอก)",
+            "risk_level": "สูง",
+            "symptoms": "ใบอ่อนบริเวณยอดที่ยังไม่คลี่ถูกกัดกินจนแห้ง • ใบมะพร้าวค่อยๆ แห้งเปลี่ยนเป็นสีน้ำตาลหรือสีขาวคล้ายหัวหงอก • ต้นมะพร้าวชะงักการเจริญเติบโตและผลผลิตลดลง",
+            "monitoring_actions": "หมั่นสำรวจสวนมะพร้าวอย่างน้อยสัปดาห์ละ 2 ครั้ง • เน้นตรวจบริเวณยอดอ่อนของมะพร้าว โดยเฉพาะมะพร้าวน้ำหอมอายุ 3 ปีขึ้นไป",
+            "reasoning": "จากการวิเคราะห์สภาพอากาศที่แห้งแล้งและอุณหภูมิที่ลดลงอย่างรวดเร็วในช่วงปลายเดือนธันวาคม ประกอบกับคำเตือนอย่างเป็นทางการของกรมส่งเสริมการเกษตรและสำนักงานเกษตรจังหวัดนครปฐมเมื่อต้นเดือนธันวาคม 2569 ระบุว่าแมลงดำหนามมะพร้าวมีแนวโน้มเพิ่มปริมาณและระบาดรุนแรงในช่วงสภาพอากาศแห้งและเปลี่ยนแปลงรวดเร็ว ทั้งนี้ ข้อเท็จจริงคือสภาพอากาศพยากรณ์ล่วงหน้าไม่มีฝนตก (0 มม.) และอุณหภูมิเฉลี่ยลดลงเหลือ 22.4 - 22.7 องศาเซลเซียส ส่วนข้ออนุมานคือสภาพอากาศแห้งนี้จะเร่งการขยายพันธุ์ของแมลงดำหนามมะพร้าวในพื้นที่สวนมะพร้าวน้ำหอมของนครปฐม (เช่น อ.สามพราน อ.นครชัยศรี) จนทำให้เกิดความเสียหายรุนแรงหากไม่มีการเฝ้าระวัง"
+          },
+          {
             "crop": "ข้าว",
-            "disease_name": "โรคไหม้ข้าว (Rice Blast)",
+            "disease_name": "โรคไหม้ข้าว",
             "risk_level": "ปานกลาง",
-            "symptoms": "แผลที่ใบข้าวมีลักษณะคล้ายรูปตาหรือกระสวย ตรงกลางแผลมีสีเทา ขอบแผลมีสีน้ำตาลเข้ม • ในระยะกล้าใบข้าวจะแห้งไหม้และยุบตัวลงเป็นหย่อมๆ • หากระบาดในระยะคอรวง จะพบแผลสีน้ำตาลเทาที่คอรวงทำให้รวงข้าวลีบและหักพับ (โรคไหม้คอรวง)",
-            "monitoring_actions": "ตรวจแปลงนาอย่างสม่ำเสมอในช่วงเช้าตรู่ โดยเฉพาะบริเวณที่ต้นข้าวขึ้นหนาแน่นหรือจุดที่ใส่ปุ๋ยไนโตรเจนเข้มข้น • สุ่มตรวจใบข้าวอย่างน้อยสัปดาห์ละ 1 ครั้ง หากพบแผลโรคไหม้เกิน 5% ของพื้นที่ใบในระยะกล้าถึงแตกกอ ให้เตรียมมาตรการควบคุม",
-            "reasoning": "สภาพอากาศพยากรณ์ล่วงหน้า 7 วันระบุว่าอุณหภูมิเฉลี่ยจะลดลงอย่างมาก (ต่ำสุด 21.6°C ในวันที่ 28 ธ.ค.) และไม่มีฝนตก ซึ่งจะทำให้เกิดสภาพอากาศเย็นในตอนเช้าและมีน้ำค้างแรง สภาพเช่นนี้เอื้อต่อการงอกและแพร่กระจายของสปอร์เชื้อรา Pyricularia oryzae สาเหตุโรคไหม้ข้าว โดยเฉพาะในแปลงนาที่ปลูกข้าวหนาแน่นและมีการใส่ปุ๋ยไนโตรเจนสูง ข้อเท็จจริงนี้ได้รับการสนับสนุนจากรายงานเตือนภัยของกรมการข้าวและกรมส่งเสริมการเกษตรในช่วงปลายเดือนธันวาคม ส่วนการระบาดในพื้นที่นครปฐมเป็นการอนุมานตามความเหมาะสมของสภาพอากาศเนื่องจากยังไม่มีรายงานการระบาดรุนแรงในระบบล่าสุด"
-          },
-          {
-            "crop": "กล้วยไม้",
-            "disease_name": "เพลี้ยไฟฝ้ายในกล้วยไม้ (Cotton Thrips)",
-            "risk_level": "สูง",
-            "symptoms": "กลีบดอกกล้วยไม้มีรอยด่างสีขาวหรือสีน้ำตาลตามขอบกลีบเนื่องจากถูกดูดกินน้ำเลี้ยง (อาการตัวกินสี) • ดอกตูมมีลักษณะแห้งฝ่อ ดำ และหลุดร่วงก่อนบาน • ใบอ่อนหรือยอดอ่อนบิดเบี้ยว หงิกงอ และชะงักการเจริญเติบโต",
-            "monitoring_actions": "ติดตั้งกับดักกาวเหนียวสีเหลืองในสวนกล้วยไม้เพื่อตรวจจับและประเมินประชากรเพลี้ยไฟ • สุ่มตรวจช่อดอกกล้วยไม้ที่มีดอกบานมากกว่า 4 ดอก จำนวน 40 ช่อดอก หากพบเพลี้ยไฟเฉลี่ยมากกว่า 8 ตัว หรือพบอาการทำลายเกิน 8 ช่อดอก ให้ดำเนินการกำจัดทันที",
-            "reasoning": "จังหวัดนครปฐมเป็นแหล่งปลูกกล้วยไม้ตัดดอกที่สำคัญ สภาพอากาศย้อนหลัง 14 วันและพยากรณ์ล่วงหน้า 7 วันที่แห้งแล้งอย่างต่อเนื่อง (ไม่มีฝนตกเลย 0 มม.) ร่วมกับอุณหภูมิที่ลดต่ำลง เป็นสภาพแวดล้อมที่เหมาะสมที่สุดสำหรับการขยายพันธุ์และระบาดของเพลี้ยไฟฝ้าย (Thrips palmi) หรือที่เกษตรกรเรียกว่า 'ตัวกินสี' ซึ่งจะเข้าทำลายดอกกล้วยไม้โดยตรง ทำให้ดอกเสียคุณภาพและไม่สามารถส่งออกได้ ข้อเท็จจริงนี้สอดคล้องกับคำเตือนภัยของกรมส่งเสริมการเกษตรที่ระบุว่าเพลี้ยไฟจะระบาดรุนแรงในช่วงอากาศแห้งแล้ง"
-          },
-          {
-            "crop": "ฝรั่ง",
-            "disease_name": "เพลี้ยแป้งในฝรั่ง (Guava Mealybug)",
-            "risk_level": "สูง",
-            "symptoms": "พบกลุ่มผงสีขาวคล้ายแป้งเกาะอยู่ตามยอดอ่อน ซอกกิ่ง ใต้ใบ และผลฝรั่ง • ผลฝรั่งมีคราบราสีดำเกาะหนาแน่นเนื่องจากเชื้อราเจริญเติบโตบนมูลหวานที่เพลี้ยแป้งขับถ่ายไว้ • ต้นฝรั่งแคระแกร็น ใบหงิกงอ และผลอ่อนร่วงหล่น",
-            "monitoring_actions": "หมั่นสำรวจแปลงฝรั่งอย่างน้อยสัปดาห์ละ 1 ครั้ง โดยเน้นตรวจบริเวณยอดอ่อน ซอกกิ่ง ใต้ใบ และผลที่ห่อไว้ • สังเกตการเคลื่อนไหวของมดบนต้นฝรั่ง เนื่องจากมดเป็นพาหะสำคัญในการนำพาเพลี้ยแป้ง",
-            "reasoning": "สวนฝรั่งในจังหวัดนครปฐม (โดยเฉพาะในเขตอำเภอสามพรานและนครชัยศรี) มีความเสี่ยงสูงมากต่อการระบาดของเพลี้ยแป้งในช่วงอากาศเย็นและแห้งที่มีหมอกในตอนเช้า เพลี้ยแป้งจะอาศัยมดเป็นพาหะในการเคลื่อนย้ายไปดูดกินน้ำเลี้ยงตามส่วนต่างๆ ของต้นฝรั่ง ทำให้ผลผลิตเสียคุณภาพและเกิดราดำ ข้อเท็จจริงนี้ได้รับการยืนยันจากคำเตือนภัยของสำนักควบคุมพืชและวัสดุทางการเกษตรที่ระบุให้เฝ้าระวังเพลี้ยแป้งในสวนฝรั่งในช่วงอากาศเย็นและมีหมอกตอนเช้า"
+            "symptoms": "ใบข้าวมีแผลจุดสีน้ำตาลคล้ายรูปตาหรือกระสวย ตรงกลางแผลมีสีเทา ขอบสีน้ำตาล • ในระยะแตกกอพบแผลช้ำสีน้ำตาลดำที่ข้อต่อใบทำให้ใบหลุดจากกาบใบ • ในระยะออกรวงพบแผลช้ำสีน้ำตาลที่คอรวงทำให้คอรวงเปื่อยหักง่าย (โรคไหม้คอรวง)",
+            "monitoring_actions": "สำรวจแปลงนาอย่างสม่ำเสมอในช่วงเช้า โดยเฉพาะแปลงที่หว่านข้าวหนาแน่นหรือใส่ปุ๋ยยูเรียสูง • ตรวจดูใบข้าวบริเวณกลางกอที่อับลมและมีความชื้นสูง",
+            "reasoning": "สภาพอากาศในช่วง 7 วันข้างหน้ามีอุณหภูมิต่ำสุดลดลงเหลือ 18.6 องศาเซลเซียส และอุณหภูมิเฉลี่ยอยู่ระหว่าง 22.4 - 26.5 องศาเซลเซียส ซึ่งอุณหภูมิในช่วง 20-25 องศาเซลเซียสในตอนกลางคืนร่วมกับความชื้นจากน้ำค้างในตอนเช้าเป็นปัจจัยที่เอื้อต่อการงอกของสปอร์เชื้อรา Pyricularia oryzae ข้อเท็จจริงคืออุณหภูมิต่ำสุดอยู่ในเกณฑ์เอื้ออำนวย ส่วนข้ออนุมานคือแม้ไม่มีฝนตก แต่น้ำค้างที่เกาะบนใบข้าวนานกว่า 10 ชั่วโมงในตอนเช้าจะเป็นตัวกระตุ้นให้เกิดโรคในแปลงที่ปลูกหนาแน่นหรือใส่ปุ๋ยไนโตรเจนสูง"
           },
           {
             "crop": "พืชผัก",
-            "disease_name": "ด้วงหมัดผักและโรคราน้ำค้างในพืชผัก (Flea Beetle and Downy Mildew)",
-            "risk_level": "สูง",
-            "symptoms": "ใบผักมีรูพรุนขนาดเล็กกระจายทั่วใบจากการกัดกินของด้วงหมัดผักตัวเต็มวัย • ต้นกล้าผักเหี่ยวเฉาและแคระแกร็นเนื่องจากตัวอ่อนด้วงหมัดผักกัดกินรากในดิน • ด้านบนใบผักพบจุดแผลสีเหลือง ส่วนใต้ใบพบขุยสีขาวถึงเทาของเส้นใยเชื้อราในตอนเช้าที่มีความชื้นสูง (โรคราน้ำค้าง)",
-            "monitoring_actions": "ตรวจแปลงผักอย่างสม่ำเสมอ โดยเฉพาะในระยะกล้า สังเกตการกระโดดของด้วงหมัดผักเมื่อเดินผ่านแปลง • ตรวจดูใต้ใบผักในช่วงเช้าตรู่เพื่อหาขุยเชื้อราสีขาวเทาของโรคราน้ำค้าง",
-            "reasoning": "พืชผักตระกูลกะหล่ำและผักกาดในจังหวัดนครปฐมมีความเสี่ยงสูงมากในช่วงนี้ เนื่องจากอากาศที่เย็นลงอย่างรวดเร็วและแห้งแล้งเอื้อต่อการระบาดของด้วงหมัดผัก ขณะเดียวกัน ความชื้นจากน้ำค้างในตอนเช้าจะกระตุ้นให้เกิดโรคราน้ำค้าง (Downy Mildew) ได้ง่าย ข้อเท็จจริงนี้ได้รับการสนับสนุนจากข้อมูลเตือนภัยการเกษตรของกรมวิชาการเกษตรที่ระบุว่าช่วงอากาศเย็นและมีความชื้นสูงในตอนเช้าเป็นช่วงระบาดสำคัญของศัตรูพืชทั้งสองชนิดนี้"
+            "disease_name": "โรคราน้ำค้างในพืชผัก",
+            "risk_level": "ปานกลาง",
+            "symptoms": "ด้านบนใบมีจุดหรือปื้นแผลสีเหลือง • ใต้ใบในตอนเช้าที่มีความชื้นสูงจะพบเส้นใยเชื้อราเป็นขุยสีขาวถึงเทาคล้ายปุยฝ้าย • หากโรครุนแรงแผลจะเปลี่ยนเป็นสีน้ำตาล ใบเหลืองและแห้งตายทั้งต้น • ในกะหล่ำดอกและบรอกโคลีก้านดอกจะยืดและบิดเบี้ยว",
+            "monitoring_actions": "หมั่นสำรวจแปลงปลูกในช่วงเช้าตรู่ที่มีอากาศเย็นและน้ำค้างจัด • พลิกดูใต้ใบพืชผักเพื่อตรวจหาขุยเชื้อราสีขาวเทา",
+            "reasoning": "สภาพอากาศหนาวเย็นในช่วงปลายปี (อุณหภูมิต่ำสุด 18.6 องศาเซลเซียส) ร่วมกับความชื้นสัมพัทธ์สูงจากน้ำค้างในตอนเช้า เป็นสภาพแวดล้อมที่เหมาะสมอย่างยิ่งต่อการเจริญเติบโตของเชื้อรา Peronospora parasitica (ในผักตระกูลกะหล่ำ เช่น คะน้า กวางตุ้ง) และ Pseudoperonospora cubensis (ในพืชตระกูลแตง) ข้อเท็จจริงคืออุณหภูมิเฉลี่ยลดลงเหลือ 22.4 - 23.1 องศาเซลเซียส ซึ่งตรงกับช่วงอุณหภูมิ 18-25 องศาเซลเซียสที่เชื้อราเจริญได้ดีที่สุด ส่วนข้ออนุมานคือแปลงผักในพื้นที่นครปฐมที่ได้รับการรดน้ำสม่ำเสมอจะมีความชื้นสะสมในทรงพุ่มสูงในช่วงเช้า ทำให้เกิดการระบาดได้ง่าย"
+          },
+          {
+            "crop": "กล้วยไม้",
+            "disease_name": "เพลี้ยไฟฝ้ายในกล้วยไม้",
+            "risk_level": "ปานกลาง",
+            "symptoms": "ขอบกลีบดอกกล้วยไม้มีอาการด่าง ขาว หรือแห้งเหี่ยว (อาการตัวกินสี) • ดอกอ่อนแห้งฝ่อและร่วงหล่น • ใบอ่อนหรือยอดอ่อนหยิกงอ ขอบใบม้วนขึ้น",
+            "monitoring_actions": "สุ่มสำรวจช่อดอกกล้วยไม้ที่มีดอกบานมากกว่า 4 ดอก จำนวน 40 ช่อดอกต่อแปลง • หากพบเพลี้ยไฟเฉลี่ย 8 ตัว หรือพบอาการทำลายบนช่อดอก 8 ช่อจาก 40 ช่อ ให้เริ่มมาตรการกำจัด",
+            "reasoning": "จังหวัดนครปฐมเป็นแหล่งปลูกกล้วยไม้ตัดดอกที่สำคัญของประเทศ สภาพอากาศที่แห้งแล้งและไม่มีฝนตก (0 มม.) ตลอดช่วงพยากรณ์ 7 วัน เป็นปัจจัยที่เอื้อต่อการแพร่กระจายและขยายพันธุ์ของเพลี้ยไฟฝ้าย (Thrips palmi) ข้อเท็จจริงจากงานวิจัยของกรมวิชาการเกษตรระบุว่า เพลี้ยไฟฝ้ายในพื้นที่นครปฐม (เช่น อ.นครชัยศรี อ.พุทธมณฑล อ.สามพราน) มีประวัติการสร้างความต้านทาน (ดื้อยา) ต่อสารเคมีหลายกลุ่มสูงมาก เช่น อิมิดาโคลพริด และอะบาเมกติน ส่วนข้ออนุมานคือสภาพอากาศที่แห้งในช่วงนี้จะทำให้ประชากรเพลี้ยไฟเพิ่มขึ้นอย่างรวดเร็วบนช่อดอกกล้วยไม้"
+          },
+          {
+            "crop": "ส้มโอ",
+            "disease_name": "ไรแดงแอฟริกันและไรสนิมส้มในส้มโอ",
+            "risk_level": "ปานกลาง",
+            "symptoms": "ใบส้มโอมีจุดสีเขียวซีดจนถึงเหลืองจางกระจายทั่วผิวใบ (ไรแดง) • ใบและผลร่วงก่อนกำหนดหากระบาดรุนแรง • ผิวผลส้มโอเปลี่ยนเป็นสีน้ำตาลอมแดงหรือสีแดงสนิมคล้ายสีมันปู (ไรสนิมส้ม) • พบผงสีขาวละเอียดคล้ายฝุ่นจับที่ผิวผลอ่อน (คราบไรสนิมส้ม)",
+            "monitoring_actions": "หมั่นสำรวจแปลงส้มโอทุก 2 สัปดาห์ โดยเฉพาะบริเวณใต้ใบและผลอ่อนที่อยู่ด้านในทรงพุ่ม • ใช้แว่นขยายขนาด 10 เท่าส่องดูบริเวณผิวผลและใต้ใบเพื่อตรวจหาตัวไร",
+            "reasoning": "ส้มโอเป็นพืชเศรษฐกิจที่สำคัญของนครปฐม (เช่น ส้มโอขาวน้ำผึ้ง และทองดี) สภาพอากาศที่แห้งแล้งและไม่มีฝนตกในช่วงปลายเดือนธันวาคมถึงต้นมกราคม เป็นปัจจัยกระตุ้นหลักให้เกิดการระบาดของไรแดงแอฟริกัน (Eutetranychus africanus) ซึ่งชอบอากาศแห้งแล้ง และไรสนิมส้ม (Phyllocoptruta oleivora) ซึ่งมักระบาดสูงในช่วงฤดูหนาว (พฤษภาคม-ธันวาคม) ข้อเท็จจริงคือไม่มีฝนตกและอุณหภูมิต่ำสุดลดลงเหลือ 18.6 องศาเซลเซียส ส่วนข้ออนุมานคือไรศัตรูพืชเหล่านี้จะเข้าทำลายใบและผลส้มโอ ทำให้ผิวผลเสียคุณภาพและขายไม่ได้ราคา"
           }
         ],
         "season": "ฤดูหนาวและช่วงเก็บเกี่ยว-เตรียมแปลง (พ.ย.-ก.พ.)",
         "weatherPattern": "อากาศเย็นช่วงเช้า มีหมอกและน้ำค้างแรง กลางวันแดดจัด ฝนน้อยและลมตะวันออกเฉียงเหนือพัดแห้ง",
         "latestWeather": {
-          "date": "2026-12-27",
-          "temperature_avg_c": 23.8,
-          "temperature_min_c": 20.4,
-          "temperature_max_c": 27.2,
+          "date": "2026-12-29",
+          "temperature_avg_c": 23,
+          "temperature_min_c": 17.9,
+          "temperature_max_c": 28.5,
           "rain_mm": 0
         },
         "nakhonPathomSeasonalGuide": [
@@ -775,36 +765,45 @@
     {
       "id": "hotspots",
       "topic": "จุดความร้อน",
-      "date": "2026-12-25",
+      "date": "2026-12-27",
       "tables": [
         "public_hotspots"
       ],
       "facts": {
-        "start": "2026-11-29",
-        "end": "2026-12-28",
+        "start": "2026-11-30",
+        "end": "2026-12-29",
         "windowDays": 30,
         "recentWindowDays": 7,
-        "detectedInDataset": 6,
+        "detectedInDataset": 7,
         "last7DaysCount": 4,
         "byDistrict": {
           "กำแพงแสน": 2,
           "บางเลน": 1,
           "สามพราน": 1,
-          "เมืองนครปฐม": 2
+          "เมืองนครปฐม": 3
         },
         "byLandUse": {
           "ชุมชนและอื่น ๆ": 1,
           "พื้นที่ริมทางหลวง": 1,
-          "พื้นที่เกษตร": 4
+          "พื้นที่เกษตร": 5
         },
         "bySubdistrict": {
           "ต.บ้านยาง (อ.เมืองนครปฐม)": 2,
           "ต.ทุ่งลูกนก (อ.กำแพงแสน)": 1,
           "ต.นราภิรมย์ (อ.บางเลน)": 1,
+          "ต.วังเย็น (อ.เมืองนครปฐม)": 1,
           "ต.หอมเกร็ด (อ.สามพราน)": 1,
           "ต.ห้วยหมอนทอง (อ.กำแพงแสน)": 1
         },
         "latestPoints": [
+          {
+            "acq_date": "2026-12-27",
+            "district": "เมืองนครปฐม",
+            "subdistrict": "วังเย็น",
+            "land_use": "พื้นที่เกษตร",
+            "confidence": "nominal",
+            "frp": 1.79
+          },
           {
             "acq_date": "2026-12-25",
             "district": "สามพราน",
@@ -857,10 +856,10 @@
         "season": "ฤดูหนาวและช่วงเก็บเกี่ยว-เตรียมแปลง (พ.ย.-ก.พ.)",
         "burnRiskContext": "ช่วงเก็บเกี่ยวข้าวนาปี เตรียมแปลงนาปรังในอำเภอบางเลน กำแพงแสน ดอนตูม และฤดูตัดอ้อยเข้าหีบในอำเภอกำแพงแสน มีความเสี่ยงสูงต่อการเผาตอซังข้าว ใบอ้อย และเศษวัชพืชในพื้นที่เกษตร ซึ่งซ้ำเติมฝุ่น PM2.5",
         "latestWeather": {
-          "date": "2026-12-27",
-          "temperature_avg_c": 23.8,
-          "temperature_min_c": 20.4,
-          "temperature_max_c": 27.2,
+          "date": "2026-12-29",
+          "temperature_avg_c": 23,
+          "temperature_min_c": 17.9,
+          "temperature_max_c": 28.5,
           "rain_mm": 0
         },
         "note": "ใช้ข้อมูลจุดความร้อนจากดาวเทียมร่วมกับประเภทการใช้ประโยชน์ที่ดิน ตำบล และบริบทฤดูกาลเกษตร เพื่อจัดลำดับการลงพื้นที่ตรวจแปลงและรณรงค์ลดการเผา ยังไม่ยืนยันเหตุไฟไหม้หรือจำนวนเกษตรกร"
@@ -884,9 +883,7 @@
           "total_updated_households": 2415,
           "cutoff_date": "2026-12-26"
         },
-        "note": "แถวจังหวัดของปีล่าสุดรวมยอดรายอำเภอแล้ว ใช้แถวนี้อ้างอิงจังหวัด ไม่บวกข้อมูลอำเภอซ้ำ",
-        "progress_pct": 7.43,
-        "remaining": 30085
+        "note": "แถวจังหวัดของปีล่าสุดรวมยอดรายอำเภอแล้ว ใช้แถวนี้อ้างอิงจังหวัด ไม่บวกข้อมูลอำเภอซ้ำ"
       }
     },
     {
@@ -968,18 +965,12 @@
           "progress_percent": 54.65,
           "snapshot_date": "2026-12-27"
         }
-      ],
-      "totals": {
-        "target_plots": 4000,
-        "drawn_plots": 419,
-        "remaining_target_plots": 3581,
-        "progress_pct": 10.48
-      }
+      ]
     },
     {
       "id": "certifications",
       "topic": "มาตรฐานสินค้า",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "dateLabel": "มาตรฐานสินค้า (วันอ้างอิงคำนวณหมดอายุ)",
       "tables": [
         "certifications"
@@ -987,174 +978,273 @@
       "facts": {
         "certificates": 5640,
         "expiredBySourceDate": 132,
-        "expiringWithin30Days": 27,
+        "expiringWithin30Days": 28,
         "missingOrInvalidExpiryDate": 3668,
-        "note": "นับรายการใบรับรอง ไม่ใช่จำนวนเกษตรกร คำนวณโดยเทียบวันหมดอายุกับวันที่สรุป ไม่ใช่วันรับรองหรือวันที่ปรับปรุงต้นทาง ต้องตรวจสถานะจริงก่อนใช้ ไม่มีชื่อบุคคลหรือรหัสแปลง",
-        "end": "2027-01-27",
-        "expiringByStandard": {
-          "GAP": 27
-        },
-        "unknownDateByStandard": {
-          "Organic Thailand": 3668
-        }
+        "note": "นับรายการใบรับรอง ไม่ใช่จำนวนเกษตรกร คำนวณโดยเทียบวันหมดอายุกับวันที่สรุป ไม่ใช่วันรับรองหรือวันที่ปรับปรุงต้นทาง ต้องตรวจสถานะจริงก่อนใช้ ไม่มีชื่อบุคคลหรือรหัสแปลง"
       }
+    }
+  ],
+  "usage": [
+    {
+      "promptTokenCount": 3489,
+      "candidatesTokenCount": 580,
+      "totalTokenCount": 4069,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 3489
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 580
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    {
+      "promptTokenCount": 4946,
+      "candidatesTokenCount": 472,
+      "totalTokenCount": 5418,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 4946
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 472
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    {
+      "promptTokenCount": 1845,
+      "candidatesTokenCount": 683,
+      "totalTokenCount": 2528,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 1845
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 683
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    {
+      "promptTokenCount": 1069,
+      "candidatesTokenCount": 324,
+      "totalTokenCount": 1393,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 1069
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 324
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    {
+      "promptTokenCount": 1506,
+      "candidatesTokenCount": 358,
+      "totalTokenCount": 1864,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 1506
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    {
+      "promptTokenCount": 697,
+      "candidatesTokenCount": 321,
+      "totalTokenCount": 1018,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 697
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    {
+      "promptTokenCount": 1468,
+      "candidatesTokenCount": 432,
+      "totalTokenCount": 1900,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 1468
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 432
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    {
+      "promptTokenCount": 11972,
+      "candidatesTokenCount": 711,
+      "totalTokenCount": 12683,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 11972
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 711
+        }
+      ],
+      "serviceTier": "standard"
     }
   ],
   "count": 8,
   "data": [
     {
-      "briefing_date": "2026-12-28",
+      "briefing_date": "2026-12-29",
       "topic_order": 0,
       "topic": "ภาพรวม",
-      "summary": "ณ 2026-12-28 ผู้บริหารควรเร่งวาดแปลงรอบแรกที่คืบหน้า 10.48% และจัดการรายการใบรับรองที่วันหมดอายุขาด 3,668; กำกับทะเบียนที่อัปเดต 2,415 จากเป้า 32,500 ครัวเรือน พร้อมติดตามระดับน้ำสูงกว่าตลิ่ง และให้พื้นที่ตรวจจุดความร้อนกับแปลงเสี่ยงก่อนสรุปเหตุ",
-      "next_steps": "กำหนดผู้รับผิดชอบเร่งวาดแปลงและตรวจรายการใบรับรอง; มอบเกษตรตำบลตรวจจุดน้ำบางเลน จุดความร้อนล่าสุด และพืชเฝ้าระวังตามพื้นที่ปลูก",
-      "limitations": "ทะเบียนนับเป็นครัวเรือน; จุดความร้อนและความเสี่ยงพืชต้องตรวจยืนยันภาคสนาม",
-      "source_dates": "น้ำ: 2026-12-27T16:50:00.000Z • โรคและแมลง: 2026-12-26 • จุดความร้อน: 2026-12-25 • ทะเบียนเกษตรกร: 2026-12-26 • การวาดแปลง (วันที่ดึงจาก GEOPLOTS): 2026-12-27 • มาตรฐานสินค้า (วันอ้างอิงคำนวณหมดอายุ): 2026-12-28",
+      "summary": "สถานการณ์เร่งด่วนจังหวัดนครปฐม ณ วันที่ 29 ธ.ค. 2569 นำโดยจุดความร้อนในรอบ 30 วันถึง 27 ธ.ค. 2569 รวม 7 จุด (7 วันล่าสุด 4 จุด) ส่วนใหญ่อยู่ในพื้นที่เกษตร 5 จุด กระจุกตัวที่ อ.เมืองนครปฐม 3 จุด รองลงมาคือ อ.กำแพงแสน 2 จุด อ.บางเลน และ อ.สามพราน อำเภอละ 1 จุด อากาศเย็นแห้งและไม่มีฝนเอื้อต่อการเผาตอซังข้าว ใบอ้อย และเศษวัชพืช ซึ่งซ้ำเติมฝุ่น PM2.5 ด้านโรคและแมลงวันที่ 28 ธ.ค. 2569 พบ 5 รายการ เสี่ยงสูง 1 รายการคือแมลงดำหนามมะพร้าว เสี่ยงปานกลาง 4 รายการคือโรคไหม้ข้าว โรคราน้ำค้างในพืชผัก เพลี้ยไฟฝ้ายในกล้วยไม้ และไรแดงแอฟริกันกับไรสนิมส้มในส้มโอ ส่วนสถานการณ์น้ำพบสถานีวัดบางไผ่นารถ อ.บางเลน สูงกว่าตลิ่ง 1 แห่ง (1.86 ม.) อากาศวันที่ 29 ธ.ค. 2569 เฉลี่ย 23 องศาเซลเซียส ต่ำสุด 17.9 ฝน 0 มม. ด้านงานทะเบียนปี 2570 ปรับปรุงแล้ว 2415 จากเป้าหมาย 32500 ครัวเรือน การวาดแปลงยังค้างจำนวนมากใน อ.สามพราน กำแพงแสน บางเลน และดอนตูม และมีใบรับรองมาตรฐานสินค้าหมดอายุ 132 รายการ",
+      "next_steps": "เกษตรตำบลและผู้บริหารควรเร่งดำเนินการตามลำดับ ดังนี้ หนึ่ง ลงพื้นที่ตรวจสอบจุดความร้อนซ้ำและล่าสุดใน ต.บ้านยาง ต.วังเย็น อ.เมืองนครปฐม ต.หอมเกร็ด อ.สามพราน และ ต.ห้วยหมอนทอง อ.กำแพงแสน เพื่อรณรงค์งดเผาตอซังข้าวและใบอ้อย สอง แจ้งเตือนและสำรวจสวนมะพร้าวน้ำหอมหาแมลงดำหนามมะพร้าวสัปดาห์ละสองครั้ง รวมถึงเฝ้าระวังโรคไหม้ข้าว โรคราน้ำค้าง เพลี้ยไฟในกล้วยไม้ และไรในส้มโอช่วงอากาศแห้งและน้ำค้างแรง สาม ติดตามระดับน้ำลุ่มต่ำใกล้สถานีวัดบางไผ่นารถ อ.บางเลน สี่ เร่งรัดการปรับปรุงทะเบียนเกษตรกร การวาดแปลงรอบที่หนึ่ง และการตรวจสอบต่ออายุใบรับรองมาตรฐานสินค้าที่หมดอายุหรือข้อมูลไม่ครบถ้วน",
+      "limitations": "ข้อมูลแต่ละหัวข้อมีวันอ้างอิงต่างกัน สรุปนี้ผสานข้อมูลรายงานจริงกับความรู้เกษตรตามฤดูกาลของนครปฐมเพื่อช่วยจัดลำดับการติดตาม",
+      "source_dates": "น้ำ: 2026-12-28T20:40:00.000Z • อากาศและฝน: 2026-12-29 • โรคและแมลง: 2026-12-28 • จุดความร้อน: 2026-12-27 • ทะเบียนเกษตรกร: 2026-12-26 • การวาดแปลง (วันที่ดึงจาก GEOPLOTS): 2026-12-27 • มาตรฐานสินค้า (วันอ้างอิงคำนวณหมดอายุ): 2026-12-29",
       "evidence_ids": [
-        "water",
-        "disease",
         "hotspots",
+        "disease",
+        "water",
+        "weather",
         "registry",
         "parcels",
         "certifications"
       ],
       "source_url": "https://dragonfly13110.github.io/npt-data/data/bi/public_water.json",
-      "generated_at": "2026-12-27T22:30:37.185Z",
-      "model": "gpt-6-luna"
+      "generated_at": "2026-12-28T20:51:28.776Z",
+      "model": "gemini-helium+fallback"
     },
     {
-      "briefing_date": "2026-12-28",
+      "briefing_date": "2026-12-29",
       "topic_order": 1,
       "topic": "น้ำ",
-      "summary": "ข้อมูลน้ำ 2026-12-27 เวลาไทย 22:00-23:50 จาก 9 สถานี มี 1 จุดสูงกว่าตลิ่ง คือวัดบางไผ่นารถ อ.บางเลน 12 ซม.; 7 จุดไม่สูงกว่าตลิ่ง และ 1 จุดไม่มีเกณฑ์เทียบ เป็นระดับน้ำเทียบตลิ่ง โดยชุดนี้ยังไม่มีข้อมูลยืนยันน้ำท่วม",
-      "next_steps": "ติดตามวัดซ้ำที่วัดบางไผ่นารถและตรวจสภาพริมตลิ่งในบางเลน; ตรวจสอบสถานีโรงเรียนวัดบางปลาก่อนเทียบ เพราะไม่มีเกณฑ์ตลิ่ง",
-      "limitations": "สถานีที่ข้อมูลเก่าหรือไม่มีเวลาวัดไม่นับ; ระดับน้ำยังไม่ยืนยันน้ำท่วม",
-      "source_dates": "น้ำ: 2026-12-27T16:50:00.000Z",
+      "summary": "รายงานสถานการณ์น้ำจังหวัดนครปฐมจากสถานีตรวจวัดทั้งหมดเก้าแห่ง พบสถานะสูงกว่าตลิ่งหนึ่งแห่งที่สถานีวัดบางไผ่นารถ อำเภอบางเลน วัดระดับน้ำได้หนึ่งจุดแปดหกเมตรจากระดับน้ำทะเลปานกลาง สถานะไม่สูงกว่าตลิ่งเจ็ดแห่ง ได้แก่ หน้าที่ว่าการอำเภอนครชัยศรี หนึ่งจุดสองเจ็ดเมตร รร.บ้านสามพราน หนึ่งจุดหนึ่งสองเมตร บางเลน หนึ่งจุดหนึ่งสองเมตร สะพานนครชัยศรี ศูนย์จุดเจ็ดแปดเมตร ศาลาดิน ศูนย์จุดเจ็ดสามเมตร คลองนราภิรมย์ หนึ่งจุดหกเมตร และประตูระบายน้ำคลองทวีวัฒนา ศูนย์จุดหกแปดเมตร ส่วนสถานะไม่มีเกณฑ์ตลิ่งหนึ่งแห่งคือโรงเรียนวัดบางปลา อำเภอบางเลน หนึ่งจุดหกเก้าเมตร ทั้งนี้ในช่วงฤดูนี้เกษตรกรในพื้นที่ลุ่มต่ำควรตรวจสอบคันดินและระบบระบายน้ำในแปลงอย่างสม่ำเสมอเพื่อป้องกันน้ำเอ่อล้นเข้าพื้นที่เกษตร",
+      "next_steps": "เกษตรตำบลควรลงพื้นที่สำรวจแปลงเกษตรใกล้จุดตรวจวัดที่ระดับน้ำสูงกว่าตลิ่ง ประสานงานกับผู้นำชุมชนเพื่อเฝ้าระวังผลกระทบต่อพืชผล และสื่อสารให้เกษตรกรบริหารจัดการน้ำในแปลงให้เหมาะสมกับสถานการณ์ปัจจุบัน",
+      "limitations": "ใช้เฉพาะค่าที่มีเวลาตรวจวัดใน 48 ชั่วโมง สถานีเก่าหรือไม่มีเวลาไม่นับเป็นสถานการณ์ปัจจุบัน",
+      "source_dates": "น้ำ: 2026-12-28T20:40:00.000Z",
       "evidence_ids": [
         "water"
       ],
       "source_url": "https://dragonfly13110.github.io/npt-data/data/bi/public_water.json",
-      "generated_at": "2026-12-27T22:30:37.185Z",
-      "model": "gpt-6-luna"
+      "generated_at": "2026-12-28T20:51:28.776Z",
+      "model": "gemini-3.5-flash-lite"
     },
     {
-      "briefing_date": "2026-12-28",
+      "briefing_date": "2026-12-29",
       "topic_order": 2,
       "topic": "อากาศและฝน",
-      "summary": "บทความ TMD วันที่ 2026-12-28 เป็นพยากรณ์ระดับภาคกลาง: เย็นถึงหนาว มีลมแรง ต่ำสุด 14-19°C สูงสุด 27-30°C ลมตะวันออกเฉียงเหนือ 15-25 กม./ชม. ผลค้น TMD พบช่วงลมต่างจากบทความแนบ ฝนรายวันเวลา 07:00 ไทย ทุกอำเภอ: 2026-12-27 0 มม.; 2026-12-28 0 มม.; 2026-12-29 0 มม.; 2026-12-30 0 มม.; 2026-12-31 0 มม.; 2027-01-01 0 มม.; 2027-01-02 0 มม.",
-      "next_steps": "ติดตามประกาศ TMD ก่อนวางแผนเรื่องลม; เกษตรตำบลตรวจฝนและอากาศจริงที่แปลงในทุกอำเภอก่อนจัดน้ำและดูแลพืช",
-      "limitations": "พยากรณ์อากาศเป็นระดับภาคกลาง; ฝนเป็นค่าจากแบบจำลองระดับอำเภอ • อ่านประกอบ (ภาคกลาง) กรมอุตุนิยมวิทยา 2026-12-28 พยากรณ์อากาศภาคกลาง อากาศเย็นถึงหนาวกับมีลมแรง",
-      "source_dates": "อากาศและฝน: 2026-12-27",
+      "summary": "ข้อมูลสภาพอากาศระดับจังหวัดจาก Open-Meteo อัปเดตเมื่อวันที่ 28 ธันวาคม 2569 ระบุว่าวันที่ 29 ธันวาคม 2569 มีอุณหภูมิเฉลี่ย 23 องศาเซลเซียส ต่ำสุด 17.9 และสูงสุด 28.5 องศาเซลเซียส ไม่มีฝน โดยช่วงวันที่ 23 ถึง 29 ธันวาคม 2569 ไม่มีฝนตก ส่วนข้อมูลคาดการณ์ฝนจาก TMD NWP และ ECMWF IFS HRES 9km ช่วงวันที่ 29 ธันวาคม 2569 ถึง 2 มกราคม 2570 ทั้งเจ็ดอำเภอไม่มีฝน วันที่ 3 มกราคม 2570 คาดว่าอำเภอดอนตูมมีฝน 0.15 มิลลิเมตร และสามพราน 0.3 มิลลิเมตร วันที่ 4 มกราคม 2570 พุทธมณฑล 0.3 มิลลิเมตร ข้อมูลนี้เป็นชุดระดับจังหวัดและแบบจำลอง ไม่ใช่สถานีตรวจวัดรายแปลง ในเชิงวิชาการ ช่วงอากาศเย็นและแห้งปลายฤดูหนาวเหมาะกับการเจริญเติบโตของผักและไม้ผล แต่ความชื้นต่ำทำให้น้ำระเหยเร็วและอาจมีน้ำค้างแรงในตอนเช้า",
+      "next_steps": "เกษตรตำบลควรลงพื้นที่ตรวจติดตามความชื้นในดินของแปลงผัก ไม้ผล และไม้ดอกไม้ประดับ เช่น กล้วยไม้และส้มโอ เน้นการวางแผนให้น้ำอย่างสม่ำเสมอในช่วงเช้าหรือเย็นเพื่อชดเชยการระเหย ตรวจดูอาการขาดน้ำของพืชอายุน้อยและเฝ้าระวังเชื้อราที่อาจมากับน้ำค้างตอนเช้า รวมถึงติดตามประกาศอากาศรายวันในพื้นที่ดอนตูม สามพราน และพุทธมณฑลช่วงต้นปีใหม่",
+      "limitations": "ข้อมูลแบบจำลองอากาศและฝน ไม่ใช่ผลตรวจวัดรายแปลง",
+      "source_dates": "อากาศและฝน: 2026-12-29",
       "evidence_ids": [
         "weather"
       ],
-      "source_url": "https://www.tmd.go.th/forecast/daily",
-      "generated_at": "2026-12-27T22:30:37.185Z",
-      "model": "gpt-6-luna",
-      "web_reference": {
-        "id": "weather",
-        "agency": "กรมอุตุนิยมวิทยา",
-        "scope": "ภาคกลาง",
-        "date": "2026-12-28",
-        "url": "https://www.tmd.go.th/forecast/daily",
-        "title": "พยากรณ์อากาศภาคกลาง อากาศเย็นถึงหนาวกับมีลมแรง"
-      },
-      "measurement_url": "https://dragonfly13110.github.io/npt-data/data/bi/public_weather.json"
+      "source_url": "https://dragonfly13110.github.io/npt-data/data/bi/public_weather.json",
+      "generated_at": "2026-12-28T20:51:28.776Z",
+      "model": "gemini-helium"
     },
     {
-      "briefing_date": "2026-12-28",
+      "briefing_date": "2026-12-29",
       "topic_order": 3,
       "topic": "โรคและแมลง",
-      "summary": "ข้อมูลเฝ้าระวัง 2026-12-26 มี 4 รายการเสี่ยง: สูง 3 ปานกลาง 1 ได้แก่ โรคไหม้ข้าว เพลี้ยไฟฝ้ายในกล้วยไม้ เพลี้ยแป้งในฝรั่ง และด้วงหมัดผักกับราน้ำค้างในผัก บทความ DOAE วันที่ 2026-12-22 กล่าวถึงการเฝ้าระวังศัตรูพืชเดือนมกราคม 2570; ระดับเสี่ยงยังต้องตรวจยืนยันรายแปลง",
-      "next_steps": "สุ่มตรวจนาบางเลน กำแพงแสน ดอนตูม; กล้วยไม้สามพราน นครชัยศรี บางเลน พุทธมณฑล; ฝรั่งสามพราน นครชัยศรี เมืองนครปฐม; ผักเมืองนครปฐม กำแพงแสน สามพราน แล้วบันทึกอาการ",
-      "limitations": "รายการเป็นความเสี่ยงจากระบบเฝ้าระวัง ไม่ยืนยันการระบาดรายแปลง • อ่านประกอบ (ส่วนกลาง) กรมส่งเสริมการเกษตร 2026-12-22 เฝ้าระวังการระบาดศัตรูพืช ประจำเดือนมกราคม 2570",
-      "source_dates": "โรคและแมลง: 2026-12-26",
+      "summary": "รายงานเฝ้าระวังวันที่ 28 ธ.ค. 2569 พบ 5 รายการ ระดับความเสี่ยงสูง 1 รายการ ได้แก่ แมลงดำหนามมะพร้าวในมะพร้าว (อาการหัวหงอก ใบอ่อนยอดแห้งเป็นสีน้ำตาลหรือขาว) ระดับปานกลาง 4 รายการ ได้แก่ โรคไหม้ข้าว โรคราน้ำค้างในพืชผัก เพลี้ยไฟฝ้ายในกล้วยไม้ และไรแดงแอฟริกันกับไรสนิมส้มในส้มโอ ทั้งนี้สภาพอากาศวันที่ 29 ธ.ค. 2569 ฝน 0 มม. อุณหภูมิเฉลี่ย 23 องศาเซลเซียส ต่ำสุด 17.9 สูงสุด 28.5 องศาเซลเซียส อากาศแห้งช่วงกลางวันจึงเอื้อให้แมลงดำหนามมะพร้าว เพลี้ยไฟ และไรขยายพันธุ์ได้ดี ส่วนอากาศเย็นและน้ำค้างแรงตอนเช้ากระตุ้นโรคไหม้ข้าวและโรคราน้ำค้าง ข้อแนะนำเฝ้าระวังเพิ่มเติมตามฤดูกาล ได้แก่ หนอนหัวดำและด้วงแรดในมะพร้าว เพลี้ยกระโดดสีน้ำตาลในข้าว เพลี้ยแป้งและแมลงวันผลไม้ในฝรั่ง และหนอนกอกับเพลี้ยจักจั่นในอ้อย โดยทั้งหมดเป็นการเฝ้าระวังเชิงป้องกัน ไม่ใช่การยืนยันการระบาดรายแปลง",
+      "next_steps": "ให้เกษตรตำบลลงพื้นที่สุ่มสำรวจแปลงเสี่ยงอย่างน้อยสัปดาห์ละครั้งถึงสองครั้ง โดยตรวจยอดอ่อนมะพร้าวน้ำหอมอายุสามปีขึ้นไป กลางกอข้าวที่ปลูกหนาแน่นหรือใส่ปุ๋ยไนโตรเจนสูง พลิกดูใต้ใบพืชผักช่วงเช้าตรู่ สุ่มตรวจช่อดอกกล้วยไม้หลายจุดต่อแปลง และใช้แว่นขยายส่องใต้ใบกับผิวผลส้มโอ แนะนำเกษตรกรจัดการแบบผสมผสาน ได้แก่ ตัดแต่งทรงพุ่มให้โปร่ง ลดการรดน้ำช่วงเย็น งดใส่ปุ๋ยไนโตรเจนเกินความจำเป็น ทำความสะอาดแปลงกำจัดวัชพืชที่เป็นแหล่งอาศัยของศัตรูพืช เก็บทำลายส่วนพืชที่มีอาการ และใช้กับดักกาวเหนียวหรือชีวภัณฑ์ตามคำแนะนำกรมส่งเสริมการเกษตร โดยไม่ระบุชื่อสารเคมีหรืออัตราผสมเอง",
+      "limitations": "ผสานผล AI เฝ้าระวังระดับจังหวัดกับความรู้โรคและแมลงตามฤดูกาล ยังไม่ยืนยันการระบาดรายแปลง ต้องตรวจอาการจริงในพื้นที่ประกอบ",
+      "source_dates": "โรคและแมลง: 2026-12-28",
       "evidence_ids": [
         "disease"
       ],
-      "source_url": "https://www.doae.go.th/%e0%b9%80%e0%b8%9d%e0%b9%89%e0%b8%b2%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%b1%e0%b8%87%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2%e0%b8%94%e0%b8%a8%e0%b8%b1%e0%b8%95%e0%b8%a3%e0%b8%b9-7/",
-      "generated_at": "2026-12-27T22:30:37.185Z",
-      "model": "gpt-6-luna",
-      "web_reference": {
-        "id": "disease",
-        "date": "2026-12-22",
-        "agency": "กรมส่งเสริมการเกษตร",
-        "scope": "ส่วนกลาง",
-        "title": "เฝ้าระวังการระบาดศัตรูพืช ประจำเดือนมกราคม 2570",
-        "url": "https://www.doae.go.th/%e0%b9%80%e0%b8%9d%e0%b9%89%e0%b8%b2%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%b1%e0%b8%87%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2%e0%b8%94%e0%b8%a8%e0%b8%b1%e0%b8%95%e0%b8%a3%e0%b8%b9-7/"
-      },
-      "measurement_url": "https://dragonfly13110.github.io/npt-data/data/bi/public_disease_reports.json"
+      "source_url": "https://dragonfly13110.github.io/npt-data/data/bi/public_disease_reports.json",
+      "generated_at": "2026-12-28T20:51:28.776Z",
+      "model": "gemini-helium"
     },
     {
-      "briefing_date": "2026-12-28",
+      "briefing_date": "2026-12-29",
       "topic_order": 4,
       "topic": "จุดความร้อน",
-      "summary": "ข้อมูลถึง 2026-12-25 พบ 6 จุดในช่วง 2026-11-29 ถึง 2026-12-28 และ 4 จุดใน 7 วันล่าสุด; จุดล่าสุดวันที่ 2026-12-25 อยู่ที่หอมเกร็ด อ.สามพราน ระบุเป็นพื้นที่เกษตร บทความ DOAE วันที่ 2026-12-27 เป็นแนวทางส่วนกลางเรื่องหยุดเผา; จุดดาวเทียมควรตรวจพื้นที่ก่อนยืนยันเหตุไฟ",
-      "next_steps": "ลงตรวจหอมเกร็ด สามพราน; ตรวจจุดบ้านยาง เมืองนครปฐม และห้วยหมอนทอง กำแพงแสน พร้อมตรวจสภาพพื้นที่ก่อนบันทึกเหตุ",
-      "limitations": "จุดความร้อนเป็นสัญญาณตรวจจับ ยังไม่ยืนยันเหตุไฟไหม้จริง • อ่านประกอบ (ส่วนกลาง) กองส่งเสริมการอารักขาพืชฯ 2026-12-27 แนวทางป้องกันและแก้ไขปัญหาหยุดเผาในพื้นที่เกษตร",
-      "source_dates": "จุดความร้อน: 2026-12-25",
+      "summary": "ข้อมูลจุดความร้อนจากดาวเทียมล่าสุดถึงวันที่ 2026-12-27 ในช่วง 30 วันล่าสุด (2026-11-30 ถึง 2026-12-29) พบจุดความร้อนรวม 7 จุด และในช่วง 7 วันล่าสุดพบ 4 จุด แบ่งตามการใช้ประโยชน์ที่ดินเป็นพื้นที่เกษตร 5 จุด ชุมชนและอื่น ๆ 1 จุด และพื้นที่ริมทางหลวง 1 จุด จุดความร้อนกระจุกตัวมากที่สุดในอำเภอเมืองนครปฐม 3 จุด รองลงมาคือกำแพงแสน 2 จุด บางเลน 1 จุด และสามพราน 1 จุด โดยพบจุดซ้ำในตำบลบ้านยาง อำเภอเมืองนครปฐม 2 จุด (วันที่ 2026-12-24) ส่วนจุดล่าสุดพบที่ตำบลวังเย็น อำเภอเมืองนครปฐม (2026-12-27) ตำบลหอมเกร็ด อำเภอสามพราน (2026-12-25) ตำบลห้วยหมอนทอง อำเภอกำแพงแสน (2026-12-22) ตำบลทุ่งลูกนก อำเภอกำแพงแสน (2026-12-14) และตำบลนราภิรมย์ อำเภอบางเลน (2026-12-03) ในเชิงวิชาการ ช่วงฤดูหนาวที่มีอากาศแห้งและไม่มีฝนตก (วันที่ 2026-12-29 อุณหภูมิเฉลี่ย 23 องศาเซลเซียส ฝน 0 มิลลิเมตร) ตรงกับช่วงเก็บเกี่ยวข้าวนาปี เตรียมนาปรัง และฤดูหีบอ้อย ทำให้มีความเสี่ยงต่อการเผาตอซังข้าว ใบอ้อย และเศษวัชพืช ซึ่งซ้ำเติมสถานการณ์ฝุ่น PM2.5 ในพื้นที่",
+      "next_steps": "เกษตรตำบลควรลงพื้นที่ตรวจแปลงและตรวจสอบข้อเท็จจริงในพื้นที่เป้าหมายเร่งด่วน ได้แก่ ตำบลบ้านยางและตำบลวังเย็น อำเภอเมืองนครปฐม รวมถึงตำบลหอมเกร็ด อำเภอสามพราน ตำบลห้วยหมอนทองและตำบลทุ่งลูกนก อำเภอกำแพงแสน และตำบลนราภิรมย์ อำเภอบางเลน พร้อมทั้งประสานผู้นำชุมชนและอาสาสมัครเกษตรประจำหมู่บ้านเพื่อรณรงค์ลดการเผาในที่โล่ง แนะนำแนวทางการจัดการเศษวัสดุเกษตรแบบไม่เผา เช่น การไถกลบตอซังข้าวเพื่อเพิ่มอินทรียวัตถุในดิน และการนำใบอ้อยไปคลุมดินหรือส่งโรงงานชีวมวล รวมถึงเฝ้าระวังพื้นที่เกษตรใกล้ชุมชนและริมทางหลวงอย่างต่อเนื่องในช่วงอากาศแห้ง",
+      "limitations": "นับจุดความร้อนจากดาวเทียมตามช่วงวันที่ระบุ ผสานบริบทฤดูกาลเกษตรเพื่อชี้เป้าลงตรวจ ยังไม่ยืนยันเหตุไฟไหม้หรือผู้กระทำ",
+      "source_dates": "จุดความร้อน: 2026-12-27",
       "evidence_ids": [
         "hotspots"
       ],
-      "source_url": "https://ppsf.doae.go.th/%e0%b9%81%e0%b8%99%e0%b8%a7%e0%b8%97%e0%b8%b2%e0%b8%87%e0%b8%9b%e0%b9%89%e0%b8%ad%e0%b8%87%e0%b8%81%e0%b8%b1%e0%b8%99%e0%b9%81%e0%b8%a5%e0%b8%b0%e0%b9%81%e0%b8%81%e0%b9%89%e0%b9%84%e0%b8%82%e0%b8%9b/",
-      "generated_at": "2026-12-27T22:30:37.185Z",
-      "model": "gpt-6-luna",
-      "web_reference": {
-        "id": "hotspots",
-        "date": "2026-12-27",
-        "agency": "กองส่งเสริมการอารักขาพืชฯ",
-        "scope": "ส่วนกลาง",
-        "title": "แนวทางป้องกันและแก้ไขปัญหาหยุดเผาในพื้นที่เกษตร",
-        "url": "https://ppsf.doae.go.th/%e0%b9%81%e0%b8%99%e0%b8%a7%e0%b8%97%e0%b8%b2%e0%b8%87%e0%b8%9b%e0%b9%89%e0%b8%ad%e0%b8%87%e0%b8%81%e0%b8%b1%e0%b8%99%e0%b9%81%e0%b8%a5%e0%b8%b0%e0%b9%81%e0%b8%81%e0%b9%89%e0%b9%84%e0%b8%82%e0%b8%9b/"
-      },
-      "measurement_url": "https://dragonfly13110.github.io/npt-data/data/bi/public_hotspots.json"
+      "source_url": "https://dragonfly13110.github.io/npt-data/data/bi/public_hotspots.json",
+      "generated_at": "2026-12-28T20:51:28.776Z",
+      "model": "gemini-helium"
     },
     {
-      "briefing_date": "2026-12-28",
+      "briefing_date": "2026-12-29",
       "topic_order": 5,
       "topic": "ทะเบียนเกษตรกร",
-      "summary": "เป้าหมายจังหวัดปี 2570: 32,500 ครัวเรือน • ทะเบียนเกษตรกรปี 2570 ณ 2026-12-26 อัปเดต 2,415 ครัวเรือนจากเป้า 32,500 คิดเป็น 7.43% เหลือ 30,085 ครัวเรือน",
-      "next_steps": "ให้เกษตรตำบลกระทบยอดสถานะครัวเรือนที่อัปเดตในแต่ละอำเภอ ก่อนรวบรวมรายงานระดับจังหวัด",
-      "limitations": "เป็นยอดระดับจังหวัด ใช้หน่วยครัวเรือนและไม่บวกยอดอำเภอซ้ำ",
+      "summary": "เป้าหมายจังหวัดปี 2570: 32,500 ครัวเรือน • ข้อมูลทะเบียนเกษตรกรจังหวัดนครปฐม ปี 2570 ณ วันที่ตัดยอด 2026-12-26 มีจำนวนครัวเรือนเกษตรกรรวม 35911 ครัวเรือน จากเป้าหมาย 32500 ครัวเรือน โดยมีครัวเรือนสุทธิรวม 2443 ครัวเรือน และครัวเรือนที่ปรับปรุงข้อมูลแล้ว 2415 ครัวเรือน ข้อมูลนี้เป็นภาพรวมจังหวัดที่รวมยอดรายอำเภอแล้ว สำหรับความสดของข้อมูลมีความล่าช้าจากวันปัจจุบันเล็กน้อยตามรอบการตัดยอด การมีฐานข้อมูลทะเบียนเกษตรกรที่ทันสมัยในช่วงปลายปีถือว่าสำคัญมากในบริบทเกษตรนครปฐม เพราะช่วยให้วางแผนการผลิตพืชเศรษฐกิจหลักอย่างข้าว ส้มโอ และไม้ผล รวมถึงติดตามสถานการณ์เพาะปลูกในฤดูกาลถัดไปได้อย่างแม่นยำ",
+      "next_steps": "เกษตรตำบลควรลงพื้นที่ประชาสัมพันธ์และติดตามเกษตรกรให้มาปรับปรุงข้อมูลทะเบียนเกษตรกรให้เป็นปัจจุบัน โดยเฉพาะกลุ่มที่ยังไม่ปรับปรุงข้อมูลในรอบนี้ พร้อมตรวจสอบความถูกต้องของชนิดพืชและพื้นที่เพาะปลูกจริง เพื่อเตรียมพร้อมข้อมูลสำหรับการบริหารจัดการพื้นที่เกษตรในระดับอำเภอและจังหวัดต่อไป",
+      "limitations": "ข้อมูลทะเบียนตามรอบวันตัดยอดของเกษตรอำเภอ ไม่ใช่ยอดที่ปรับปรุงวันนี้",
       "source_dates": "ทะเบียนเกษตรกร: 2026-12-26",
       "evidence_ids": [
         "registry"
       ],
       "source_url": "https://dragonfly13110.github.io/npt-data/data/bi/farmer_registry.json",
-      "generated_at": "2026-12-27T22:30:37.185Z",
-      "model": "gpt-6-luna"
+      "generated_at": "2026-12-28T20:51:28.776Z",
+      "model": "gemini-helium"
     },
     {
-      "briefing_date": "2026-12-28",
+      "briefing_date": "2026-12-29",
       "topic_order": 6,
       "topic": "การวาดแปลง",
-      "summary": "ข้อมูล GEOPLOTS วันที่ 2026-12-27 เทียบเป้าวาดแปลงรอบแรก 4,000 แปลง วาดแล้ว 419 แปลง (10.48%) เหลือ 3,581; ดอนตูม 0/238 กำแพงแสน 1/898 บางเลน 33/856",
-      "next_steps": "เร่งงานที่ดอนตูม กำแพงแสน และบางเลน; เกษตรตำบลตรวจตำแหน่งและขอบเขตแปลงกับเอกสารก่อนส่งผลงานรอบแรก",
-      "limitations": "เป็นจำนวนแปลงเทียบเป้ารอบแรก ไม่ใช่จำนวนครัวเรือน",
+      "summary": "ข้อมูลการวาดแปลงรอบที่ 1 ปี 2570 ณ วันที่ดึงสำเนา 2026-12-27 พบความคืบหน้าแตกต่างกันรายอำเภอ โดยอำเภอพุทธมณฑลวาดได้ 47 จาก 86 แปลง คิดเป็นร้อยละ 54.65 และอำเภอนครชัยศรีวาดได้ 165 จาก 319 แปลง คิดเป็นร้อยละ 51.72 ขณะที่อำเภอสามพรานมีเป้าหมายสูงสุด 1212 แปลง วาดได้ 148 แปลง คงเหลือ 1064 แปลง ส่วนอำเภอเมืองนครปฐมวาดได้ 25 จาก 391 แปลง อำเภอบางเลนวาดได้ 33 จาก 856 แปลง อำเภอกำแพงแสนวาดได้ 1 จาก 898 แปลง และอำเภอดอนตูมยังไม่มีการวาดแปลง คงเหลือ 238 แปลง ทั้งนี้ฐานข้อมูลผังแปลงที่สมบูรณ์มีความสำคัญต่อการวางแผนดูแลพืชเศรษฐกิจนครปฐมและการติดตามสถานการณ์เกษตรในพื้นที่ได้อย่างแม่นยำ",
+      "next_steps": "เกษตรตำบลและผู้บริหารควรเร่งประสานงานลงพื้นที่อำเภอดอนตูม อำเภอกำแพงแสน และอำเภอบางเลน เพื่อตรวจสอบอุปสรรคในการบันทึกข้อมูลแปลง พร้อมจัดลำดับความสำคัญติดตามพื้นที่ที่มีจำนวนแปลงคงเหลือสูงอย่างอำเภอสามพราน และถอดบทเรียนวิธีการทำงานจากอำเภอพุทธมณฑลและอำเภอนครชัยศรีมาปรับใช้ให้เหมาะสมกับบริบทแต่ละพื้นที่",
+      "limitations": "ความคืบหน้าตามวันรายงานต้นทางของการวาดแปลง อาจยังไม่มีงานที่ทำหลังจากวันดังกล่าว",
       "source_dates": "การวาดแปลง (วันที่ดึงจาก GEOPLOTS): 2026-12-27",
       "evidence_ids": [
         "parcels"
       ],
       "source_url": "https://dragonfly13110.github.io/npt-data/data/bi/geoplots_parcel_progress.json",
-      "generated_at": "2026-12-27T22:30:37.185Z",
-      "model": "gpt-6-luna"
+      "generated_at": "2026-12-28T20:51:28.776Z",
+      "model": "gemini-helium"
     },
     {
-      "briefing_date": "2026-12-28",
+      "briefing_date": "2026-12-29",
       "topic_order": 7,
       "topic": "มาตรฐานสินค้า",
-      "summary": "ณ 2026-12-28 มีใบรับรอง 5,640 รายการ เทียบวันหมดอายุกับวันที่สรุปพบหมดอายุแล้ว 132 รายการ; จะหมดภายใน 30 วันถึง 2027-01-27 จำนวน 27 รายการ; วันหมดอายุขาดหรือไม่ถูกต้อง 3,668 รายการ",
-      "next_steps": "แยกรายการหมดอายุ 132 ออกจากรายการวันขาดหรือผิด 3,668; ตรวจรายการ GAP ที่ใกล้หมดและ Organic Thailand ที่ขาดวันหมดอายุกับสำนักงานเกษตรอำเภอ",
-      "limitations": "นับรายการใบรับรอง ไม่ใช่จำนวนเกษตรกร; ควรตรวจสถานะจริงก่อนใช้",
-      "source_dates": "มาตรฐานสินค้า (วันอ้างอิงคำนวณหมดอายุ): 2026-12-28",
+      "summary": "สรุปข้อมูลใบรับรองมาตรฐานสินค้าในจังหวัดนครปฐมตามรายงานวันที่สองเดือนธันวาคมพุทธศักราชสองพันห้าร้อยหกสิบเก้า พบรายการใบรับรองทั้งหมดห้าพันห้าร้อยสี่รายการ โดยมีรายการที่หมดอายุแล้วหนึ่งร้อยสามสิบสองรายการ รายการที่จะหมดอายุภายในสามสิบวันยี่สิบแปดรายการ และรายการที่มีวันหมดอายุไม่ถูกต้องหรือขาดหายไปสามพันหกร้อยหกสิบแปดรายการ การที่ใบรับรองหมดอายุหรือข้อมูลวันหมดอายุไม่ครบถ้วนมีความสำคัญมากในฤดูกาลนี้ เนื่องจากอาจส่งผลกระทบต่อความเชื่อมั่นของผู้บริโภคและการจำหน่ายสินค้าเกษตรในตลาดทั้งในและต่างประเทศ อีกทั้งยังสะท้อนถึงความจำเป็นในการเร่งปรับปรุงระบบฐานข้อมูลและการต่ออายุใบรับรองให้เป็นปัจจุบัน เพื่อรักษามาตรฐานการผลิตพืชเศรษฐกิจสำคัญของจังหวัดให้อยู่ในเกณฑ์ที่ดีและมีความปลอดภัยต่อผู้บริโภคอย่างต่อเนื่อง",
+      "next_steps": "ควรลงพื้นที่ติดตามแปลงเกษตรกรเพื่อตรวจสอบสถานะการดำเนินงานจริง ประสานงานกับหน่วยงานที่เกี่ยวข้องในการช่วยเหลือเกษตรกรยื่นต่ออายุใบรับรองที่กำลังจะหมดอายุภายในสามสิบวัน พร้อมทั้งเร่งสำรวจและปรับปรุงข้อมูลวันหมดอายุของรายการที่ขาดหายไปให้ถูกต้องครบถ้วนเพื่อประโยชน์ในการบริหารจัดการสินค้าเกษตรต่อไป",
+      "limitations": "คำนวณจากวันหมดอายุในข้อมูล นับใบรับรอง ไม่ใช่เกษตรกร ข้อมูลที่ไม่มีวันหมดอายุอยู่ระหว่างยืนยันต้นทาง",
+      "source_dates": "มาตรฐานสินค้า (วันอ้างอิงคำนวณหมดอายุ): 2026-12-29",
       "evidence_ids": [
         "certifications"
       ],
       "source_url": "https://dragonfly13110.github.io/npt-data/data/bi/certifications.json",
-      "generated_at": "2026-12-27T22:30:37.185Z",
-      "model": "gpt-6-luna"
+      "generated_at": "2026-12-28T20:51:28.776Z",
+      "model": "gemini-3.5-flash-lite"
     }
-  ],
-  "webCheckedAt": "2026-12-27T22:35:52.495Z",
-  "reasoningEffort": "max"
+  ]
 }
